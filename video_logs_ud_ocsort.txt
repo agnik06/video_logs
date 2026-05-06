@@ -1,0 +1,612 @@
+02-01 15:58:27.526 29724 29850 F libc    : Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 29850 (AsyncTask #1), pid 29724 (binder:29724_4)
+02-01 15:58:27.680 29907 29907 F DEBUG   : *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+02-01 15:58:27.680 29907 29907 F DEBUG   : Build fingerprint: 'samsung/m2qsqw/m2q:16/BP4A.250916.030/S947USQU0AYK3_OYN0AYK3:userdebug/test-keys'
+02-01 15:58:27.680 29907 29907 F DEBUG   : Kernel Release: '6.12.30-android16-5-ud-abogkiS947USQU0AYK3-4k'
+02-01 15:58:27.680 29907 29907 F DEBUG   : Revision: '8'
+02-01 15:58:27.680 29907 29907 F DEBUG   : ABI: 'arm64'
+02-01 15:58:27.680 29907 29907 F DEBUG   : Processor: '-1'
+02-01 15:58:27.680 29907 29907 F DEBUG   : Timestamp: 2026-02-01 15:58:27.558838601+0530
+02-01 15:58:27.680 29907 29907 F DEBUG   : Process uptime: 13s
+02-01 15:58:27.680 29907 29907 F DEBUG   : Executable: /system/bin/app_process64
+02-01 15:58:27.680 29907 29907 F DEBUG   : Cmdline: vizinsight.atl.sceneoptimizerpro
+02-01 15:58:27.680 29907 29907 F DEBUG   : pid: 29724, tid: 29850, name: AsyncTask #1  >>> vizinsight.atl.sceneoptimizerpro <<<
+02-01 15:58:27.680 29907 29907 F DEBUG   : uid: 10397
+02-01 15:58:27.680 29907 29907 F DEBUG   : tagged_addr_ctrl: 0000000000000001 (PR_TAGGED_ADDR_ENABLE)
+02-01 15:58:27.680 29907 29907 F DEBUG   : pac_enabled_keys: 000000000000000f (PR_PAC_APIAKEY, PR_PAC_APIBKEY, PR_PAC_APDAKEY, PR_PAC_APDBKEY)
+02-01 15:58:27.680 29907 29907 F DEBUG   : esr: 0000000092000006 (Data Abort Exception 0x24)
+02-01 15:58:27.680 29907 29907 F DEBUG   : signal 6 (SIGABRT), code -1 (SI_QUEUE), fault addr --------
+02-01 15:58:27.680 29907 29907 F DEBUG   : Abort message: 'terminating with uncaught exception of type std::bad_alloc: std::bad_alloc'
+02-01 15:58:27.680 29907 29907 F DEBUG   :     x0  0000000000000000  x1  000000000000749a  x2  0000000000000006  x3  00000079c91f4720
+02-01 15:58:27.680 29907 29907 F DEBUG   :     x4  736f646277641f73  x5  736f646277641f73  x6  736f646277641f73  x7  7f7f7f7f7f7f7f7f
+02-01 15:58:27.680 29907 29907 F DEBUG   :     x8  00000000000000f0  x9  a90380bb28f31fe4  x10 000000ff00000020  x11 000000003b9ac9ff
+02-01 15:58:27.680 29907 29907 F DEBUG   :     x12 000000007fffffff  x13 000000000ac633ca  x14 00004d04ffdf814f  x15 0000000034155555
+02-01 15:58:27.680 29907 29907 F DEBUG   :     x16 0000007d2f5b4138  x17 0000007d2f5996c0  x18 00000079c5950000  x19 000000000000741c
+02-01 15:58:27.680 29907 29907 F DEBUG   :     x20 000000000000749a  x21 00000000ffffffff  x22 00000000ffffff80  x23 00000000ffffffc8
+02-01 15:58:27.680 29907 29907 F DEBUG   :     x24 00000079c91f4850  x25 0000007d2f5b5290  x26 00000079c91f48b8  x27 0000007a83cbec50
+02-01 15:58:27.680 29907 29907 F DEBUG   :     x28 0000007a83cbece8  x29 00000079c91f47a0
+02-01 15:58:27.680 29907 29907 F DEBUG   :     lr  0000007d2f53a784  sp  00000079c91f4720  pc  0000007d2f53a7a8  pst 0000000000001000
+02-01 15:58:27.680 29907 29907 F DEBUG   :     esr 0000000092000006
+02-01 15:58:27.680 29907 29907 F DEBUG   : 67 total frames
+02-01 15:58:27.680 29907 29907 F DEBUG   : backtrace:
+02-01 15:58:27.680 29907 29907 F DEBUG   :       #00 pc 00000000000757a8  /apex/com.android.runtime/lib64/bionic/libc.so (abort+160) (BuildId: e28deee9fc7ad1daecee81acb7c02e5b)
+02-01 15:58:27.680 29907 29907 F DEBUG   :       #01 pc 00000000000476a4  /data/app/~~7vjEdAiqnNeeBOAP3JAh9A==/vizinsight.atl.sceneoptimizerpro-nyl0wVftnJc3GdvZXGU_Wg==/lib/arm64/libc++.so (abort_message+244) (BuildId: 0d31a2cd7b6a5b44c355320c2cd1c162)
+02-01 15:58:27.680 29907 29907 F DEBUG   :       #02 pc 00000000000478ac  /data/app/~~7vjEdAiqnNeeBOAP3JAh9A==/vizinsight.atl.sceneoptimizerpro-nyl0wVftnJc3GdvZXGU_Wg==/lib/arm64/libc++.so (demangling_terminate_handler()+268) (BuildId: 0d31a2cd7b6a5b44c355320c2cd1c162)
+02-01 15:58:27.680 29907 29907 F DEBUG   :       #03 pc 0000000000059d04  /data/app/~~7vjEdAiqnNeeBOAP3JAh9A==/vizinsight.atl.sceneoptimizerpro-nyl0wVftnJc3GdvZXGU_Wg==/lib/arm64/libc++.so (std::__terminate(void (*)())+12) (BuildId: 0d31a2cd7b6a5b44c355320c2cd1c162)
+02-01 15:58:27.680 29907 29907 F DEBUG   :       #04 pc 00000000000593fc  /data/app/~~7vjEdAiqnNeeBOAP3JAh9A==/vizinsight.atl.sceneoptimizerpro-nyl0wVftnJc3GdvZXGU_Wg==/lib/arm64/libc++.so (__cxxabiv1::failed_throw(__cxxabiv1::__cxa_exception*)+28) (BuildId: 0d31a2cd7b6a5b44c355320c2cd1c162)
+02-01 15:58:27.680 29907 29907 F DEBUG   :       #05 pc 0000000000059378  /data/app/~~7vjEdAiqnNeeBOAP3JAh9A==/vizinsight.atl.sceneoptimizerpro-nyl0wVftnJc3GdvZXGU_Wg==/lib/arm64/libc++.so (__cxa_throw+120) (BuildId: 0d31a2cd7b6a5b44c355320c2cd1c162)
+02-01 15:58:27.680 29907 29907 F DEBUG   :       #06 pc 00000000000d7218  /data/app/~~7vjEdAiqnNeeBOAP3JAh9A==/vizinsight.atl.sceneoptimizerpro-nyl0wVftnJc3GdvZXGU_Wg==/lib/arm64/libUnifiedDetector.camera.samsung.so (Eigen::DenseStorage<float, -1, -1, 1, 0>::resize(long, long, long)+172) (BuildId: 1d35fbae6d1e54cdc468f7d8766db9993f3595be)
+02-01 15:58:27.680 29907 29907 F DEBUG   :       #07 pc 00000000000e1a1c  /data/app/~~7vjEdAiqnNeeBOAP3JAh9A==/vizinsight.atl.sceneoptimizerpro-nyl0wVftnJc3GdvZXGU_Wg==/lib/arm64/libUnifiedDetector.camera.samsung.so (ocsort::KalmanFilterNew::unfreeze()+5388) (BuildId: 1d35fbae6d1e54cdc468f7d8766db9993f3595be)
+02-01 15:58:27.680 29907 29907 F DEBUG   :       #08 pc 00000000000ded60  /data/app/~~7vjEdAiqnNeeBOAP3JAh9A==/vizinsight.atl.sceneoptimizerpro-nyl0wVftnJc3GdvZXGU_Wg==/lib/arm64/libUnifiedDetector.camera.samsung.so (ocsort::KalmanFilterNew::update(Eigen::Matrix<float, -1, 1, 0, -1, 1>*)+100) (BuildId: 1d35fbae6d1e54cdc468f7d8766db9993f3595be)
+02-01 15:58:27.680 29907 29907 F DEBUG   :       #09 pc 00000000000dbde0  /data/app/~~7vjEdAiqnNeeBOAP3JAh9A==/vizinsight.atl.sceneoptimizerpro-nyl0wVftnJc3GdvZXGU_Wg==/lib/arm64/libUnifiedDetector.camera.samsung.so (ocsort::KalmanBoxTracker::update(Eigen::Matrix<float, 5, 1, 0, 5, 1>*, int)+2108) (BuildId: 1d35fbae6d1e54cdc468f7d8766db9993f3595be)
+02-01 15:58:27.680 29907 29907 F DEBUG   :       #10 pc 00000000000f7590  /data/app/~~7vjEdAiqnNeeBOAP3JAh9A==/vizinsight.atl.sceneoptimizerpro-nyl0wVftnJc3GdvZXGU_Wg==/lib/arm64/libUnifiedDetector.camera.samsung.so (ocsort::OCSort::update(Eigen::Matrix<float, -1, -1, 0, -1, -1>)+2248) (BuildId: 1d35fbae6d1e54cdc468f7d8766db9993f3595be)
+02-01 15:58:27.680 29907 29907 F DEBUG   :       #11 pc 0000000000091b8c  /data/app/~~7vjEdAiqnNeeBOAP3JAh9A==/vizinsight.atl.sceneoptimizerpro-nyl0wVftnJc3GdvZXGU_Wg==/lib/arm64/libUnifiedDetector.camera.samsung.so (UnifiedDetectorImpl::execute_with_tracking(char*, int, int, int, unified_detector::UnifiedDetector::UNIFIED_DETECTOR_EXECUTE_PARAM::ImageFormat, unified_detector::UnifiedDetector::UNIFIED_DETECTOR_MODE::Mode, unified_detector::UnifiedDetector::UNIFIED_DETECTOR_EXECUTE_PARAM::ZoomType, char*)+1544) (BuildId: 1d35fbae6d1e54cdc468f7d8766db9993f3595be)
+02-01 15:58:27.680 29907 29907 F DEBUG   :       #12 pc 0000000000084b80  /data/app/~~7vjEdAiqnNeeBOAP3JAh9A==/vizinsight.atl.sceneoptimizerpro-nyl0wVftnJc3GdvZXGU_Wg==/lib/arm64/libUnifiedDetector.camera.samsung.so (unified_detector::UnifiedDetector::execute_with_tracking(unified_detector::UnifiedDetector::UNIFIED_DETECTOR_MODE, unified_detector::UnifiedDetector::UNIFIED_DETECTOR_EXECUTE_PARAM, char*)+44) (BuildId: 1d35fbae6d1e54cdc468f7d8766db9993f3595be)
+02-01 15:58:27.680 29907 29907 F DEBUG   :       #13 pc 000000000001474c  /data/app/~~7vjEdAiqnNeeBOAP3JAh9A==/vizinsight.atl.sceneoptimizerpro-nyl0wVftnJc3GdvZXGU_Wg==/lib/arm64/libSceneSegmenterJNI.so (Java_vizinsight_atl_image_1segmenter_VZImageSegmenter_executeWithTrackJNI+176) (BuildId: 72b09ffb27e237fc447db0e131440094e9fba044)
+02-01 15:58:27.680 29907 29907 F DEBUG   :       #14 pc 00000000002e5100  /apex/com.android.art/lib64/libart.so (art_quick_generic_jni_trampoline+144) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:58:27.680 29907 29907 F DEBUG   :       #15 pc 00000000002cdd94  /apex/com.android.art/lib64/libart.so (art_quick_invoke_stub+612) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:58:27.680 29907 29907 F DEBUG   :       #16 pc 000000000026e624  /apex/com.android.art/lib64/libart.so (art::ArtMethod::Invoke(art::Thread*, unsigned int*, unsigned int, art::JValue*, char const*)+220) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:58:27.680 29907 29907 F DEBUG   :       #17 pc 0000000000508928  /apex/com.android.art/lib64/libart.so (bool art::interpreter::DoCall<true>(art::ArtMethod*, art::Thread*, art::ShadowFrame&, art::Instruction const*, unsigned short, bool, art::JValue*)+2008) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:58:27.680 29907 29907 F DEBUG   :       #18 pc 000000000048d078  /apex/com.android.art/lib64/libart.so (void art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+8480) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:58:27.680 29907 29907 F DEBUG   :       #19 pc 00000000003c49d8  /apex/com.android.art/lib64/libart.so (ExecuteSwitchImplAsm+8) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:58:27.680 29907 29907 F DEBUG   :       #20 pc 0000000000001e98  <anonymous:7d626b7000> (vizinsight.atl.image_segmenter.VZImageSegmenter.execute+0)
+02-01 15:58:27.680 29907 29907 F DEBUG   :       #21 pc 00000000003c55a4  /apex/com.android.art/lib64/libart.so (art::interpreter::ArtInterpreterToInterpreterBridge(art::Thread*, art::CodeItemDataAccessor const&, art::ShadowFrame*, art::JValue*)+448) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:58:27.680 29907 29907 F DEBUG   :       #22 pc 0000000000508750  /apex/com.android.art/lib64/libart.so (bool art::interpreter::DoCall<true>(art::ArtMethod*, art::Thread*, art::ShadowFrame&, art::Instruction const*, unsigned short, bool, art::JValue*)+1536) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:58:27.680 29907 29907 F DEBUG   :       #23 pc 000000000048d078  /apex/com.android.art/lib64/libart.so (void art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+8480) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:58:27.680 29907 29907 F DEBUG   :       #24 pc 00000000003c49d8  /apex/com.android.art/lib64/libart.so (ExecuteSwitchImplAsm+8) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:58:27.680 29907 29907 F DEBUG   :       #25 pc 00000000000020b8  <anonymous:7d626b7000> (vizinsight.atl.image_segmenter.VZImageSegmenter.execute+0)
+02-01 15:58:27.680 29907 29907 F DEBUG   :       #26 pc 00000000003c4630  /apex/com.android.art/lib64/libart.so (art::interpreter::Execute(art::Thread*, art::CodeItemDataAccessor const&, art::ShadowFrame&, art::JValue, bool, bool) (.__uniq.112435418011751916792819755956732575238.llvm.15926011731833139376)+364) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:58:27.680 29907 29907 F DEBUG   :       #27 pc 00000000003c3d64  /apex/com.android.art/lib64/libart.so (artQuickToInterpreterBridge+1020) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:58:27.680 29907 29907 F DEBUG   :       #28 pc 00000000002e5238  /apex/com.android.art/lib64/libart.so (art_quick_to_interpreter_bridge+88) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:58:27.680 29907 29907 F DEBUG   :       #29 pc 00000000005a087c  [anon_shmem:dalvik-jit-code-cache] (offset 0x2000000) (vizinsight.atl.sceneoptimizerpro.BatchTestActivity$TestRunner.doInBackground+1900)
+02-01 15:58:27.680 29907 29907 F DEBUG   :       #30 pc 00000000002ce0f0  /apex/com.android.art/lib64/libart.so (art_quick_osr_stub+64) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:58:27.680 29907 29907 F DEBUG   :       #31 pc 0000000000359244  /apex/com.android.art/lib64/libart.so (art::jit::Jit::MaybeDoOnStackReplacement(art::Thread*, art::ArtMethod*, unsigned int, int, art::JValue*)+1228) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:58:27.680 29907 29907 F DEBUG   :       #32 pc 000000000048d380  /apex/com.android.art/lib64/libart.so (void art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+9256) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:58:27.680 29907 29907 F DEBUG   :       #33 pc 00000000003c49d8  /apex/com.android.art/lib64/libart.so (ExecuteSwitchImplAsm+8) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:58:27.680 29907 29907 F DEBUG   :       #34 pc 00000000000141c8  <anonymous:7d42f2f000> (vizinsight.atl.sceneoptimizerpro.BatchTestActivity$TestRunner.doInBackground+0)
+02-01 15:58:27.680 29907 29907 F DEBUG   :       #35 pc 00000000003c55a4  /apex/com.android.art/lib64/libart.so (art::interpreter::ArtInterpreterToInterpreterBridge(art::Thread*, art::CodeItemDataAccessor const&, art::ShadowFrame*, art::JValue*)+448) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:58:27.680 29907 29907 F DEBUG   :       #36 pc 000000000057f8a4  /apex/com.android.art/lib64/libart.so (bool art::interpreter::DoCall<false>(art::ArtMethod*, art::Thread*, art::ShadowFrame&, art::Instruction const*, unsigned short, bool, art::JValue*)+3696) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:58:27.680 29907 29907 F DEBUG   :       #37 pc 000000000048b524  /apex/com.android.art/lib64/libart.so (void art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+1484) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:58:27.680 29907 29907 F DEBUG   :       #38 pc 00000000003c49d8  /apex/com.android.art/lib64/libart.so (ExecuteSwitchImplAsm+8) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:58:27.680 29907 29907 F DEBUG   :       #39 pc 0000000000014f9c  <anonymous:7d42f2f000> (vizinsight.atl.sceneoptimizerpro.BatchTestActivity$TestRunner.doInBackground+0)
+02-01 15:58:27.680 29907 29907 F DEBUG   :       #40 pc 00000000003c55a4  /apex/com.android.art/lib64/libart.so (art::interpreter::ArtInterpreterToInterpreterBridge(art::Thread*, art::CodeItemDataAccessor const&, art::ShadowFrame*, art::JValue*)+448) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:58:27.680 29907 29907 F DEBUG   :       #41 pc 000000000057f8a4  /apex/com.android.art/lib64/libart.so (bool art::interpreter::DoCall<false>(art::ArtMethod*, art::Thread*, art::ShadowFrame&, art::Instruction const*, unsigned short, bool, art::JValue*)+3696) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:58:27.680 29907 29907 F DEBUG   :       #42 pc 000000000048b524  /apex/com.android.art/lib64/libart.so (void art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+1484) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:58:27.680 29907 29907 F DEBUG   :       #43 pc 00000000003c49d8  /apex/com.android.art/lib64/libart.so (ExecuteSwitchImplAsm+8) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:58:27.680 29907 29907 F DEBUG   :       #44 pc 0000000000335b58  /system/framework/framework.jar (offset 0x1030000) (android.os.AsyncTask$3.call+0)
+02-01 15:58:27.680 29907 29907 F DEBUG   :       #45 pc 00000000003c55a4  /apex/com.android.art/lib64/libart.so (art::interpreter::ArtInterpreterToInterpreterBridge(art::Thread*, art::CodeItemDataAccessor const&, art::ShadowFrame*, art::JValue*)+448) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:58:27.680 29907 29907 F DEBUG   :       #46 pc 000000000057f8a4  /apex/com.android.art/lib64/libart.so (bool art::interpreter::DoCall<false>(art::ArtMethod*, art::Thread*, art::ShadowFrame&, art::Instruction const*, unsigned short, bool, art::JValue*)+3696) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:58:27.680 29907 29907 F DEBUG   :       #47 pc 000000000048b6ec  /apex/com.android.art/lib64/libart.so (void art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+1940) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:58:27.680 29907 29907 F DEBUG   :       #48 pc 00000000003c49d8  /apex/com.android.art/lib64/libart.so (ExecuteSwitchImplAsm+8) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:58:27.680 29907 29907 F DEBUG   :       #49 pc 0000000000252d1c  /apex/com.android.art/javalib/core-oj.jar (java.util.concurrent.FutureTask.run+0)
+02-01 15:58:27.680 29907 29907 F DEBUG   :       #50 pc 00000000003c55a4  /apex/com.android.art/lib64/libart.so (art::interpreter::ArtInterpreterToInterpreterBridge(art::Thread*, art::CodeItemDataAccessor const&, art::ShadowFrame*, art::JValue*)+448) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:58:27.680 29907 29907 F DEBUG   :       #51 pc 000000000057f8a4  /apex/com.android.art/lib64/libart.so (bool art::interpreter::DoCall<false>(art::ArtMethod*, art::Thread*, art::ShadowFrame&, art::Instruction const*, unsigned short, bool, art::JValue*)+3696) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:58:27.680 29907 29907 F DEBUG   :       #52 pc 000000000048b6ec  /apex/com.android.art/lib64/libart.so (void art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+1940) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:58:27.680 29907 29907 F DEBUG   :       #53 pc 00000000003c49d8  /apex/com.android.art/lib64/libart.so (ExecuteSwitchImplAsm+8) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:58:27.680 29907 29907 F DEBUG   :       #54 pc 0000000000335d3c  /system/framework/framework.jar (offset 0x1030000) (android.os.AsyncTask$SerialExecutor$1.run+0)
+02-01 15:58:27.680 29907 29907 F DEBUG   :       #55 pc 00000000003c4630  /apex/com.android.art/lib64/libart.so (art::interpreter::Execute(art::Thread*, art::CodeItemDataAccessor const&, art::ShadowFrame&, art::JValue, bool, bool) (.__uniq.112435418011751916792819755956732575238.llvm.15926011731833139376)+364) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:58:27.680 29907 29907 F DEBUG   :       #56 pc 00000000003c3d64  /apex/com.android.art/lib64/libart.so (artQuickToInterpreterBridge+1020) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:58:27.680 29907 29907 F DEBUG   :       #57 pc 00000000002e5238  /apex/com.android.art/lib64/libart.so (art_quick_to_interpreter_bridge+88) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:58:27.680 29907 29907 F DEBUG   :       #58 pc 00000000002adf6c  [anon_shmem:dalvik-jit-code-cache] (offset 0x2000000) (java.util.concurrent.ThreadPoolExecutor.runWorker+444)
+02-01 15:58:27.680 29907 29907 F DEBUG   :       #59 pc 00000000002add00  [anon_shmem:dalvik-jit-code-cache] (offset 0x2000000) (java.util.concurrent.ThreadPoolExecutor$Worker.run+128)
+02-01 15:58:27.680 29907 29907 F DEBUG   :       #60 pc 0000000000004af8  [anon_shmem:dalvik-jit-code-cache] (offset 0x2000000) (java.lang.Thread.run+136)
+02-01 15:58:27.680 29907 29907 F DEBUG   :       #61 pc 00000000002cdd94  /apex/com.android.art/lib64/libart.so (art_quick_invoke_stub+612) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:58:27.680 29907 29907 F DEBUG   :       #62 pc 000000000026e624  /apex/com.android.art/lib64/libart.so (art::ArtMethod::Invoke(art::Thread*, unsigned int*, unsigned int, art::JValue*, char const*)+220) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:58:27.680 29907 29907 F DEBUG   :       #63 pc 00000000004c3e2c  /apex/com.android.art/lib64/libart.so (art::Thread::CreateCallback(void*)+1184) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:58:27.680 29907 29907 F DEBUG   :       #64 pc 00000000004c397c  /apex/com.android.art/lib64/libart.so (art::Thread::CreateCallbackWithUffdGc(void*)+8) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:58:27.680 29907 29907 F DEBUG   :       #65 pc 00000000000866ec  /apex/com.android.runtime/lib64/bionic/libc.so (__pthread_start(void*) (.__uniq.67847048707805468364044055584648682506)+184) (BuildId: e28deee9fc7ad1daecee81acb7c02e5b)
+02-01 15:58:27.680 29907 29907 F DEBUG   :       #66 pc 000000000007900c  /apex/com.android.runtime/lib64/bionic/libc.so (__start_thread+68) (BuildId: e28deee9fc7ad1daecee81acb7c02e5b)
+02-01 15:59:08.857 30742 30960 F libc    : Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 30960 (AsyncTask #1), pid 30742 (binder:30742_4)
+02-01 15:59:09.046 31099 31099 F DEBUG   : *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+02-01 15:59:09.046 31099 31099 F DEBUG   : Build fingerprint: 'samsung/m2qsqw/m2q:16/BP4A.250916.030/S947USQU0AYK3_OYN0AYK3:userdebug/test-keys'
+02-01 15:59:09.046 31099 31099 F DEBUG   : Kernel Release: '6.12.30-android16-5-ud-abogkiS947USQU0AYK3-4k'
+02-01 15:59:09.046 31099 31099 F DEBUG   : Revision: '8'
+02-01 15:59:09.046 31099 31099 F DEBUG   : ABI: 'arm64'
+02-01 15:59:09.046 31099 31099 F DEBUG   : Processor: '-1'
+02-01 15:59:09.046 31099 31099 F DEBUG   : Timestamp: 2026-02-01 15:59:08.893096919+0530
+02-01 15:59:09.046 31099 31099 F DEBUG   : Process uptime: 12s
+02-01 15:59:09.046 31099 31099 F DEBUG   : Executable: /system/bin/app_process64
+02-01 15:59:09.046 31099 31099 F DEBUG   : Cmdline: vizinsight.atl.sceneoptimizerpro
+02-01 15:59:09.046 31099 31099 F DEBUG   : pid: 30742, tid: 30960, name: AsyncTask #1  >>> vizinsight.atl.sceneoptimizerpro <<<
+02-01 15:59:09.046 31099 31099 F DEBUG   : uid: 10397
+02-01 15:59:09.046 31099 31099 F DEBUG   : tagged_addr_ctrl: 0000000000000001 (PR_TAGGED_ADDR_ENABLE)
+02-01 15:59:09.046 31099 31099 F DEBUG   : pac_enabled_keys: 000000000000000f (PR_PAC_APIAKEY, PR_PAC_APIBKEY, PR_PAC_APDAKEY, PR_PAC_APDBKEY)
+02-01 15:59:09.046 31099 31099 F DEBUG   : esr: 0000000092000007 (Data Abort Exception 0x24)
+02-01 15:59:09.046 31099 31099 F DEBUG   : signal 6 (SIGABRT), code -1 (SI_QUEUE), fault addr --------
+02-01 15:59:09.046 31099 31099 F DEBUG   : Abort message: 'terminating with uncaught exception of type std::bad_alloc: std::bad_alloc'
+02-01 15:59:09.046 31099 31099 F DEBUG   :     x0  0000000000000000  x1  00000000000078f0  x2  0000000000000006  x3  00000079c99f4720
+02-01 15:59:09.046 31099 31099 F DEBUG   :     x4  736f646277641f73  x5  736f646277641f73  x6  736f646277641f73  x7  7f7f7f7f7f7f7f7f
+02-01 15:59:09.046 31099 31099 F DEBUG   :     x8  00000000000000f0  x9  d527eb2aabdcfef0  x10 000000ff00000020  x11 000000003b9ac9ff
+02-01 15:59:09.046 31099 31099 F DEBUG   :     x12 000000007fffffff  x13 000000000ac6753c  x14 00004d052f2c4714  x15 0000000034155555
+02-01 15:59:09.046 31099 31099 F DEBUG   :     x16 0000007d2f5b4138  x17 0000007d2f5996c0  x18 00000079c69c4000  x19 0000000000007816
+02-01 15:59:09.046 31099 31099 F DEBUG   :     x20 00000000000078f0  x21 00000000ffffffff  x22 00000000ffffff80  x23 00000000ffffffc8
+02-01 15:59:09.046 31099 31099 F DEBUG   :     x24 00000079c99f4850  x25 0000007d2f5b5290  x26 00000079c99f48b8  x27 0000007a83c9fca0
+02-01 15:59:09.046 31099 31099 F DEBUG   :     x28 0000007a83c9fd38  x29 00000079c99f47a0
+02-01 15:59:09.046 31099 31099 F DEBUG   :     lr  0000007d2f53a784  sp  00000079c99f4720  pc  0000007d2f53a7a8  pst 0000000000001000
+02-01 15:59:09.046 31099 31099 F DEBUG   :     esr 0000000092000007
+02-01 15:59:09.046 31099 31099 F DEBUG   : 67 total frames
+02-01 15:59:09.046 31099 31099 F DEBUG   : backtrace:
+02-01 15:59:09.046 31099 31099 F DEBUG   :       #00 pc 00000000000757a8  /apex/com.android.runtime/lib64/bionic/libc.so (abort+160) (BuildId: e28deee9fc7ad1daecee81acb7c02e5b)
+02-01 15:59:09.046 31099 31099 F DEBUG   :       #01 pc 00000000000476a4  /data/app/~~7vjEdAiqnNeeBOAP3JAh9A==/vizinsight.atl.sceneoptimizerpro-nyl0wVftnJc3GdvZXGU_Wg==/lib/arm64/libc++.so (abort_message+244) (BuildId: 0d31a2cd7b6a5b44c355320c2cd1c162)
+02-01 15:59:09.046 31099 31099 F DEBUG   :       #02 pc 00000000000478ac  /data/app/~~7vjEdAiqnNeeBOAP3JAh9A==/vizinsight.atl.sceneoptimizerpro-nyl0wVftnJc3GdvZXGU_Wg==/lib/arm64/libc++.so (demangling_terminate_handler()+268) (BuildId: 0d31a2cd7b6a5b44c355320c2cd1c162)
+02-01 15:59:09.046 31099 31099 F DEBUG   :       #03 pc 0000000000059d04  /data/app/~~7vjEdAiqnNeeBOAP3JAh9A==/vizinsight.atl.sceneoptimizerpro-nyl0wVftnJc3GdvZXGU_Wg==/lib/arm64/libc++.so (std::__terminate(void (*)())+12) (BuildId: 0d31a2cd7b6a5b44c355320c2cd1c162)
+02-01 15:59:09.046 31099 31099 F DEBUG   :       #04 pc 00000000000593fc  /data/app/~~7vjEdAiqnNeeBOAP3JAh9A==/vizinsight.atl.sceneoptimizerpro-nyl0wVftnJc3GdvZXGU_Wg==/lib/arm64/libc++.so (__cxxabiv1::failed_throw(__cxxabiv1::__cxa_exception*)+28) (BuildId: 0d31a2cd7b6a5b44c355320c2cd1c162)
+02-01 15:59:09.046 31099 31099 F DEBUG   :       #05 pc 0000000000059378  /data/app/~~7vjEdAiqnNeeBOAP3JAh9A==/vizinsight.atl.sceneoptimizerpro-nyl0wVftnJc3GdvZXGU_Wg==/lib/arm64/libc++.so (__cxa_throw+120) (BuildId: 0d31a2cd7b6a5b44c355320c2cd1c162)
+02-01 15:59:09.046 31099 31099 F DEBUG   :       #06 pc 00000000000d7218  /data/app/~~7vjEdAiqnNeeBOAP3JAh9A==/vizinsight.atl.sceneoptimizerpro-nyl0wVftnJc3GdvZXGU_Wg==/lib/arm64/libUnifiedDetector.camera.samsung.so (Eigen::DenseStorage<float, -1, -1, 1, 0>::resize(long, long, long)+172) (BuildId: 1d35fbae6d1e54cdc468f7d8766db9993f3595be)
+02-01 15:59:09.046 31099 31099 F DEBUG   :       #07 pc 00000000000e1a1c  /data/app/~~7vjEdAiqnNeeBOAP3JAh9A==/vizinsight.atl.sceneoptimizerpro-nyl0wVftnJc3GdvZXGU_Wg==/lib/arm64/libUnifiedDetector.camera.samsung.so (ocsort::KalmanFilterNew::unfreeze()+5388) (BuildId: 1d35fbae6d1e54cdc468f7d8766db9993f3595be)
+02-01 15:59:09.046 31099 31099 F DEBUG   :       #08 pc 00000000000ded60  /data/app/~~7vjEdAiqnNeeBOAP3JAh9A==/vizinsight.atl.sceneoptimizerpro-nyl0wVftnJc3GdvZXGU_Wg==/lib/arm64/libUnifiedDetector.camera.samsung.so (ocsort::KalmanFilterNew::update(Eigen::Matrix<float, -1, 1, 0, -1, 1>*)+100) (BuildId: 1d35fbae6d1e54cdc468f7d8766db9993f3595be)
+02-01 15:59:09.046 31099 31099 F DEBUG   :       #09 pc 00000000000dbde0  /data/app/~~7vjEdAiqnNeeBOAP3JAh9A==/vizinsight.atl.sceneoptimizerpro-nyl0wVftnJc3GdvZXGU_Wg==/lib/arm64/libUnifiedDetector.camera.samsung.so (ocsort::KalmanBoxTracker::update(Eigen::Matrix<float, 5, 1, 0, 5, 1>*, int)+2108) (BuildId: 1d35fbae6d1e54cdc468f7d8766db9993f3595be)
+02-01 15:59:09.046 31099 31099 F DEBUG   :       #10 pc 00000000000f7590  /data/app/~~7vjEdAiqnNeeBOAP3JAh9A==/vizinsight.atl.sceneoptimizerpro-nyl0wVftnJc3GdvZXGU_Wg==/lib/arm64/libUnifiedDetector.camera.samsung.so (ocsort::OCSort::update(Eigen::Matrix<float, -1, -1, 0, -1, -1>)+2248) (BuildId: 1d35fbae6d1e54cdc468f7d8766db9993f3595be)
+02-01 15:59:09.046 31099 31099 F DEBUG   :       #11 pc 0000000000091b8c  /data/app/~~7vjEdAiqnNeeBOAP3JAh9A==/vizinsight.atl.sceneoptimizerpro-nyl0wVftnJc3GdvZXGU_Wg==/lib/arm64/libUnifiedDetector.camera.samsung.so (UnifiedDetectorImpl::execute_with_tracking(char*, int, int, int, unified_detector::UnifiedDetector::UNIFIED_DETECTOR_EXECUTE_PARAM::ImageFormat, unified_detector::UnifiedDetector::UNIFIED_DETECTOR_MODE::Mode, unified_detector::UnifiedDetector::UNIFIED_DETECTOR_EXECUTE_PARAM::ZoomType, char*)+1544) (BuildId: 1d35fbae6d1e54cdc468f7d8766db9993f3595be)
+02-01 15:59:09.046 31099 31099 F DEBUG   :       #12 pc 0000000000084b80  /data/app/~~7vjEdAiqnNeeBOAP3JAh9A==/vizinsight.atl.sceneoptimizerpro-nyl0wVftnJc3GdvZXGU_Wg==/lib/arm64/libUnifiedDetector.camera.samsung.so (unified_detector::UnifiedDetector::execute_with_tracking(unified_detector::UnifiedDetector::UNIFIED_DETECTOR_MODE, unified_detector::UnifiedDetector::UNIFIED_DETECTOR_EXECUTE_PARAM, char*)+44) (BuildId: 1d35fbae6d1e54cdc468f7d8766db9993f3595be)
+02-01 15:59:09.046 31099 31099 F DEBUG   :       #13 pc 000000000001474c  /data/app/~~7vjEdAiqnNeeBOAP3JAh9A==/vizinsight.atl.sceneoptimizerpro-nyl0wVftnJc3GdvZXGU_Wg==/lib/arm64/libSceneSegmenterJNI.so (Java_vizinsight_atl_image_1segmenter_VZImageSegmenter_executeWithTrackJNI+176) (BuildId: 72b09ffb27e237fc447db0e131440094e9fba044)
+02-01 15:59:09.046 31099 31099 F DEBUG   :       #14 pc 00000000002e5100  /apex/com.android.art/lib64/libart.so (art_quick_generic_jni_trampoline+144) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:09.046 31099 31099 F DEBUG   :       #15 pc 00000000002cdd94  /apex/com.android.art/lib64/libart.so (art_quick_invoke_stub+612) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:09.046 31099 31099 F DEBUG   :       #16 pc 000000000026e624  /apex/com.android.art/lib64/libart.so (art::ArtMethod::Invoke(art::Thread*, unsigned int*, unsigned int, art::JValue*, char const*)+220) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:09.047 31099 31099 F DEBUG   :       #17 pc 0000000000508928  /apex/com.android.art/lib64/libart.so (bool art::interpreter::DoCall<true>(art::ArtMethod*, art::Thread*, art::ShadowFrame&, art::Instruction const*, unsigned short, bool, art::JValue*)+2008) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:09.047 31099 31099 F DEBUG   :       #18 pc 000000000048d078  /apex/com.android.art/lib64/libart.so (void art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+8480) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:09.047 31099 31099 F DEBUG   :       #19 pc 00000000003c49d8  /apex/com.android.art/lib64/libart.so (ExecuteSwitchImplAsm+8) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:09.047 31099 31099 F DEBUG   :       #20 pc 0000000000001e98  <anonymous:7d626b7000> (vizinsight.atl.image_segmenter.VZImageSegmenter.execute+0)
+02-01 15:59:09.047 31099 31099 F DEBUG   :       #21 pc 00000000003c55a4  /apex/com.android.art/lib64/libart.so (art::interpreter::ArtInterpreterToInterpreterBridge(art::Thread*, art::CodeItemDataAccessor const&, art::ShadowFrame*, art::JValue*)+448) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:09.047 31099 31099 F DEBUG   :       #22 pc 0000000000508750  /apex/com.android.art/lib64/libart.so (bool art::interpreter::DoCall<true>(art::ArtMethod*, art::Thread*, art::ShadowFrame&, art::Instruction const*, unsigned short, bool, art::JValue*)+1536) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:09.047 31099 31099 F DEBUG   :       #23 pc 000000000048d078  /apex/com.android.art/lib64/libart.so (void art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+8480) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:09.047 31099 31099 F DEBUG   :       #24 pc 00000000003c49d8  /apex/com.android.art/lib64/libart.so (ExecuteSwitchImplAsm+8) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:09.047 31099 31099 F DEBUG   :       #25 pc 00000000000020b8  <anonymous:7d626b7000> (vizinsight.atl.image_segmenter.VZImageSegmenter.execute+0)
+02-01 15:59:09.047 31099 31099 F DEBUG   :       #26 pc 00000000003c4630  /apex/com.android.art/lib64/libart.so (art::interpreter::Execute(art::Thread*, art::CodeItemDataAccessor const&, art::ShadowFrame&, art::JValue, bool, bool) (.__uniq.112435418011751916792819755956732575238.llvm.15926011731833139376)+364) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:09.047 31099 31099 F DEBUG   :       #27 pc 00000000003c3d64  /apex/com.android.art/lib64/libart.so (artQuickToInterpreterBridge+1020) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:09.047 31099 31099 F DEBUG   :       #28 pc 00000000002e5238  /apex/com.android.art/lib64/libart.so (art_quick_to_interpreter_bridge+88) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:09.047 31099 31099 F DEBUG   :       #29 pc 0000000000594d6c  [anon_shmem:dalvik-jit-code-cache] (offset 0x2000000) (vizinsight.atl.sceneoptimizerpro.BatchTestActivity$TestRunner.doInBackground+1900)
+02-01 15:59:09.047 31099 31099 F DEBUG   :       #30 pc 00000000002ce0f0  /apex/com.android.art/lib64/libart.so (art_quick_osr_stub+64) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:09.047 31099 31099 F DEBUG   :       #31 pc 0000000000359244  /apex/com.android.art/lib64/libart.so (art::jit::Jit::MaybeDoOnStackReplacement(art::Thread*, art::ArtMethod*, unsigned int, int, art::JValue*)+1228) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:09.047 31099 31099 F DEBUG   :       #32 pc 000000000048d380  /apex/com.android.art/lib64/libart.so (void art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+9256) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:09.047 31099 31099 F DEBUG   :       #33 pc 00000000003c49d8  /apex/com.android.art/lib64/libart.so (ExecuteSwitchImplAsm+8) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:09.047 31099 31099 F DEBUG   :       #34 pc 00000000000141c8  <anonymous:7d435c9000> (vizinsight.atl.sceneoptimizerpro.BatchTestActivity$TestRunner.doInBackground+0)
+02-01 15:59:09.047 31099 31099 F DEBUG   :       #35 pc 00000000003c55a4  /apex/com.android.art/lib64/libart.so (art::interpreter::ArtInterpreterToInterpreterBridge(art::Thread*, art::CodeItemDataAccessor const&, art::ShadowFrame*, art::JValue*)+448) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:09.047 31099 31099 F DEBUG   :       #36 pc 000000000057f8a4  /apex/com.android.art/lib64/libart.so (bool art::interpreter::DoCall<false>(art::ArtMethod*, art::Thread*, art::ShadowFrame&, art::Instruction const*, unsigned short, bool, art::JValue*)+3696) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:09.047 31099 31099 F DEBUG   :       #37 pc 000000000048b524  /apex/com.android.art/lib64/libart.so (void art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+1484) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:09.047 31099 31099 F DEBUG   :       #38 pc 00000000003c49d8  /apex/com.android.art/lib64/libart.so (ExecuteSwitchImplAsm+8) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:09.047 31099 31099 F DEBUG   :       #39 pc 0000000000014f9c  <anonymous:7d435c9000> (vizinsight.atl.sceneoptimizerpro.BatchTestActivity$TestRunner.doInBackground+0)
+02-01 15:59:09.047 31099 31099 F DEBUG   :       #40 pc 00000000003c55a4  /apex/com.android.art/lib64/libart.so (art::interpreter::ArtInterpreterToInterpreterBridge(art::Thread*, art::CodeItemDataAccessor const&, art::ShadowFrame*, art::JValue*)+448) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:09.047 31099 31099 F DEBUG   :       #41 pc 000000000057f8a4  /apex/com.android.art/lib64/libart.so (bool art::interpreter::DoCall<false>(art::ArtMethod*, art::Thread*, art::ShadowFrame&, art::Instruction const*, unsigned short, bool, art::JValue*)+3696) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:09.047 31099 31099 F DEBUG   :       #42 pc 000000000048b524  /apex/com.android.art/lib64/libart.so (void art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+1484) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:09.047 31099 31099 F DEBUG   :       #43 pc 00000000003c49d8  /apex/com.android.art/lib64/libart.so (ExecuteSwitchImplAsm+8) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:09.047 31099 31099 F DEBUG   :       #44 pc 0000000000335b58  /system/framework/framework.jar (offset 0x1030000) (android.os.AsyncTask$3.call+0)
+02-01 15:59:09.047 31099 31099 F DEBUG   :       #45 pc 00000000003c55a4  /apex/com.android.art/lib64/libart.so (art::interpreter::ArtInterpreterToInterpreterBridge(art::Thread*, art::CodeItemDataAccessor const&, art::ShadowFrame*, art::JValue*)+448) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:09.047 31099 31099 F DEBUG   :       #46 pc 000000000057f8a4  /apex/com.android.art/lib64/libart.so (bool art::interpreter::DoCall<false>(art::ArtMethod*, art::Thread*, art::ShadowFrame&, art::Instruction const*, unsigned short, bool, art::JValue*)+3696) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:09.047 31099 31099 F DEBUG   :       #47 pc 000000000048b6ec  /apex/com.android.art/lib64/libart.so (void art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+1940) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:09.047 31099 31099 F DEBUG   :       #48 pc 00000000003c49d8  /apex/com.android.art/lib64/libart.so (ExecuteSwitchImplAsm+8) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:09.047 31099 31099 F DEBUG   :       #49 pc 0000000000252d1c  /apex/com.android.art/javalib/core-oj.jar (java.util.concurrent.FutureTask.run+0)
+02-01 15:59:09.047 31099 31099 F DEBUG   :       #50 pc 00000000003c55a4  /apex/com.android.art/lib64/libart.so (art::interpreter::ArtInterpreterToInterpreterBridge(art::Thread*, art::CodeItemDataAccessor const&, art::ShadowFrame*, art::JValue*)+448) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:09.047 31099 31099 F DEBUG   :       #51 pc 000000000057f8a4  /apex/com.android.art/lib64/libart.so (bool art::interpreter::DoCall<false>(art::ArtMethod*, art::Thread*, art::ShadowFrame&, art::Instruction const*, unsigned short, bool, art::JValue*)+3696) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:09.047 31099 31099 F DEBUG   :       #52 pc 000000000048b6ec  /apex/com.android.art/lib64/libart.so (void art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+1940) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:09.047 31099 31099 F DEBUG   :       #53 pc 00000000003c49d8  /apex/com.android.art/lib64/libart.so (ExecuteSwitchImplAsm+8) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:09.047 31099 31099 F DEBUG   :       #54 pc 0000000000335d3c  /system/framework/framework.jar (offset 0x1030000) (android.os.AsyncTask$SerialExecutor$1.run+0)
+02-01 15:59:09.047 31099 31099 F DEBUG   :       #55 pc 00000000003c4630  /apex/com.android.art/lib64/libart.so (art::interpreter::Execute(art::Thread*, art::CodeItemDataAccessor const&, art::ShadowFrame&, art::JValue, bool, bool) (.__uniq.112435418011751916792819755956732575238.llvm.15926011731833139376)+364) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:09.047 31099 31099 F DEBUG   :       #56 pc 00000000003c3d64  /apex/com.android.art/lib64/libart.so (artQuickToInterpreterBridge+1020) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:09.047 31099 31099 F DEBUG   :       #57 pc 00000000002e5238  /apex/com.android.art/lib64/libart.so (art_quick_to_interpreter_bridge+88) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:09.047 31099 31099 F DEBUG   :       #58 pc 00000000002ad70c  [anon_shmem:dalvik-jit-code-cache] (offset 0x2000000) (java.util.concurrent.ThreadPoolExecutor.runWorker+444)
+02-01 15:59:09.047 31099 31099 F DEBUG   :       #59 pc 00000000002ad020  [anon_shmem:dalvik-jit-code-cache] (offset 0x2000000) (java.util.concurrent.ThreadPoolExecutor$Worker.run+128)
+02-01 15:59:09.047 31099 31099 F DEBUG   :       #60 pc 0000000000004af8  [anon_shmem:dalvik-jit-code-cache] (offset 0x2000000) (java.lang.Thread.run+136)
+02-01 15:59:09.047 31099 31099 F DEBUG   :       #61 pc 00000000002cdd94  /apex/com.android.art/lib64/libart.so (art_quick_invoke_stub+612) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:09.047 31099 31099 F DEBUG   :       #62 pc 000000000026e624  /apex/com.android.art/lib64/libart.so (art::ArtMethod::Invoke(art::Thread*, unsigned int*, unsigned int, art::JValue*, char const*)+220) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:09.047 31099 31099 F DEBUG   :       #63 pc 00000000004c3e2c  /apex/com.android.art/lib64/libart.so (art::Thread::CreateCallback(void*)+1184) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:09.047 31099 31099 F DEBUG   :       #64 pc 00000000004c397c  /apex/com.android.art/lib64/libart.so (art::Thread::CreateCallbackWithUffdGc(void*)+8) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:09.047 31099 31099 F DEBUG   :       #65 pc 00000000000866ec  /apex/com.android.runtime/lib64/bionic/libc.so (__pthread_start(void*) (.__uniq.67847048707805468364044055584648682506)+184) (BuildId: e28deee9fc7ad1daecee81acb7c02e5b)
+02-01 15:59:09.047 31099 31099 F DEBUG   :       #66 pc 000000000007900c  /apex/com.android.runtime/lib64/bionic/libc.so (__start_thread+68) (BuildId: e28deee9fc7ad1daecee81acb7c02e5b)
+02-01 15:59:42.394 31418 31551 F libc    : Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 31551 (AsyncTask #1), pid 31418 (binder:31418_4)
+02-01 15:59:42.611 31619 31619 F DEBUG   : *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+02-01 15:59:42.611 31619 31619 F DEBUG   : Build fingerprint: 'samsung/m2qsqw/m2q:16/BP4A.250916.030/S947USQU0AYK3_OYN0AYK3:userdebug/test-keys'
+02-01 15:59:42.611 31619 31619 F DEBUG   : Kernel Release: '6.12.30-android16-5-ud-abogkiS947USQU0AYK3-4k'
+02-01 15:59:42.611 31619 31619 F DEBUG   : Revision: '8'
+02-01 15:59:42.611 31619 31619 F DEBUG   : ABI: 'arm64'
+02-01 15:59:42.611 31619 31619 F DEBUG   : Processor: '-1'
+02-01 15:59:42.611 31619 31619 F DEBUG   : Timestamp: 2026-02-01 15:59:42.433651281+0530
+02-01 15:59:42.611 31619 31619 F DEBUG   : Process uptime: 13s
+02-01 15:59:42.611 31619 31619 F DEBUG   : Executable: /system/bin/app_process64
+02-01 15:59:42.611 31619 31619 F DEBUG   : Cmdline: vizinsight.atl.sceneoptimizerpro
+02-01 15:59:42.611 31619 31619 F DEBUG   : pid: 31418, tid: 31551, name: AsyncTask #1  >>> vizinsight.atl.sceneoptimizerpro <<<
+02-01 15:59:42.611 31619 31619 F DEBUG   : uid: 10397
+02-01 15:59:42.611 31619 31619 F DEBUG   : tagged_addr_ctrl: 0000000000000001 (PR_TAGGED_ADDR_ENABLE)
+02-01 15:59:42.611 31619 31619 F DEBUG   : pac_enabled_keys: 000000000000000f (PR_PAC_APIAKEY, PR_PAC_APIBKEY, PR_PAC_APDAKEY, PR_PAC_APDBKEY)
+02-01 15:59:42.611 31619 31619 F DEBUG   : esr: 0000000092000006 (Data Abort Exception 0x24)
+02-01 15:59:42.611 31619 31619 F DEBUG   : signal 6 (SIGABRT), code -1 (SI_QUEUE), fault addr --------
+02-01 15:59:42.611 31619 31619 F DEBUG   : Abort message: 'terminating with uncaught exception of type std::bad_alloc: std::bad_alloc'
+02-01 15:59:42.611 31619 31619 F DEBUG   :     x0  0000000000000000  x1  0000000000007b3f  x2  0000000000000006  x3  00000079ca7f4720
+02-01 15:59:42.611 31619 31619 F DEBUG   :     x4  736f646277641f73  x5  736f646277641f73  x6  736f646277641f73  x7  7f7f7f7f7f7f7f7f
+02-01 15:59:42.611 31619 31619 F DEBUG   :     x8  00000000000000f0  x9  a1d39c2e6048be97  x10 000000ff00000020  x11 000000003b9ac9ff
+02-01 15:59:42.611 31619 31619 F DEBUG   :     x12 000000007fffffff  x13 000000000ac6a2b2  x14 00004d05558d88ce  x15 0000000034155555
+02-01 15:59:42.611 31619 31619 F DEBUG   :     x16 0000007d2f5b4138  x17 0000007d2f5996c0  x18 00000079c2834000  x19 0000000000007aba
+02-01 15:59:42.611 31619 31619 F DEBUG   :     x20 0000000000007b3f  x21 00000000ffffffff  x22 00000000ffffff80  x23 00000000ffffffc8
+02-01 15:59:42.611 31619 31619 F DEBUG   :     x24 00000079ca7f4850  x25 0000007d2f5b5290  x26 00000079ca7f48b8  x27 0000007a83ca3690
+02-01 15:59:42.611 31619 31619 F DEBUG   :     x28 0000007a83ca3728  x29 00000079ca7f47a0
+02-01 15:59:42.611 31619 31619 F DEBUG   :     lr  0000007d2f53a784  sp  00000079ca7f4720  pc  0000007d2f53a7a8  pst 0000000000001000
+02-01 15:59:42.611 31619 31619 F DEBUG   :     esr 0000000092000006
+02-01 15:59:42.611 31619 31619 F DEBUG   : 67 total frames
+02-01 15:59:42.611 31619 31619 F DEBUG   : backtrace:
+02-01 15:59:42.611 31619 31619 F DEBUG   :       #00 pc 00000000000757a8  /apex/com.android.runtime/lib64/bionic/libc.so (abort+160) (BuildId: e28deee9fc7ad1daecee81acb7c02e5b)
+02-01 15:59:42.611 31619 31619 F DEBUG   :       #01 pc 00000000000476a4  /data/app/~~7vjEdAiqnNeeBOAP3JAh9A==/vizinsight.atl.sceneoptimizerpro-nyl0wVftnJc3GdvZXGU_Wg==/lib/arm64/libc++.so (abort_message+244) (BuildId: 0d31a2cd7b6a5b44c355320c2cd1c162)
+02-01 15:59:42.611 31619 31619 F DEBUG   :       #02 pc 00000000000478ac  /data/app/~~7vjEdAiqnNeeBOAP3JAh9A==/vizinsight.atl.sceneoptimizerpro-nyl0wVftnJc3GdvZXGU_Wg==/lib/arm64/libc++.so (demangling_terminate_handler()+268) (BuildId: 0d31a2cd7b6a5b44c355320c2cd1c162)
+02-01 15:59:42.611 31619 31619 F DEBUG   :       #03 pc 0000000000059d04  /data/app/~~7vjEdAiqnNeeBOAP3JAh9A==/vizinsight.atl.sceneoptimizerpro-nyl0wVftnJc3GdvZXGU_Wg==/lib/arm64/libc++.so (std::__terminate(void (*)())+12) (BuildId: 0d31a2cd7b6a5b44c355320c2cd1c162)
+02-01 15:59:42.611 31619 31619 F DEBUG   :       #04 pc 00000000000593fc  /data/app/~~7vjEdAiqnNeeBOAP3JAh9A==/vizinsight.atl.sceneoptimizerpro-nyl0wVftnJc3GdvZXGU_Wg==/lib/arm64/libc++.so (__cxxabiv1::failed_throw(__cxxabiv1::__cxa_exception*)+28) (BuildId: 0d31a2cd7b6a5b44c355320c2cd1c162)
+02-01 15:59:42.611 31619 31619 F DEBUG   :       #05 pc 0000000000059378  /data/app/~~7vjEdAiqnNeeBOAP3JAh9A==/vizinsight.atl.sceneoptimizerpro-nyl0wVftnJc3GdvZXGU_Wg==/lib/arm64/libc++.so (__cxa_throw+120) (BuildId: 0d31a2cd7b6a5b44c355320c2cd1c162)
+02-01 15:59:42.611 31619 31619 F DEBUG   :       #06 pc 00000000000d7218  /data/app/~~7vjEdAiqnNeeBOAP3JAh9A==/vizinsight.atl.sceneoptimizerpro-nyl0wVftnJc3GdvZXGU_Wg==/lib/arm64/libUnifiedDetector.camera.samsung.so (Eigen::DenseStorage<float, -1, -1, 1, 0>::resize(long, long, long)+172) (BuildId: 1d35fbae6d1e54cdc468f7d8766db9993f3595be)
+02-01 15:59:42.611 31619 31619 F DEBUG   :       #07 pc 00000000000e1a1c  /data/app/~~7vjEdAiqnNeeBOAP3JAh9A==/vizinsight.atl.sceneoptimizerpro-nyl0wVftnJc3GdvZXGU_Wg==/lib/arm64/libUnifiedDetector.camera.samsung.so (ocsort::KalmanFilterNew::unfreeze()+5388) (BuildId: 1d35fbae6d1e54cdc468f7d8766db9993f3595be)
+02-01 15:59:42.611 31619 31619 F DEBUG   :       #08 pc 00000000000ded60  /data/app/~~7vjEdAiqnNeeBOAP3JAh9A==/vizinsight.atl.sceneoptimizerpro-nyl0wVftnJc3GdvZXGU_Wg==/lib/arm64/libUnifiedDetector.camera.samsung.so (ocsort::KalmanFilterNew::update(Eigen::Matrix<float, -1, 1, 0, -1, 1>*)+100) (BuildId: 1d35fbae6d1e54cdc468f7d8766db9993f3595be)
+02-01 15:59:42.611 31619 31619 F DEBUG   :       #09 pc 00000000000dbde0  /data/app/~~7vjEdAiqnNeeBOAP3JAh9A==/vizinsight.atl.sceneoptimizerpro-nyl0wVftnJc3GdvZXGU_Wg==/lib/arm64/libUnifiedDetector.camera.samsung.so (ocsort::KalmanBoxTracker::update(Eigen::Matrix<float, 5, 1, 0, 5, 1>*, int)+2108) (BuildId: 1d35fbae6d1e54cdc468f7d8766db9993f3595be)
+02-01 15:59:42.611 31619 31619 F DEBUG   :       #10 pc 00000000000f7590  /data/app/~~7vjEdAiqnNeeBOAP3JAh9A==/vizinsight.atl.sceneoptimizerpro-nyl0wVftnJc3GdvZXGU_Wg==/lib/arm64/libUnifiedDetector.camera.samsung.so (ocsort::OCSort::update(Eigen::Matrix<float, -1, -1, 0, -1, -1>)+2248) (BuildId: 1d35fbae6d1e54cdc468f7d8766db9993f3595be)
+02-01 15:59:42.611 31619 31619 F DEBUG   :       #11 pc 0000000000091b8c  /data/app/~~7vjEdAiqnNeeBOAP3JAh9A==/vizinsight.atl.sceneoptimizerpro-nyl0wVftnJc3GdvZXGU_Wg==/lib/arm64/libUnifiedDetector.camera.samsung.so (UnifiedDetectorImpl::execute_with_tracking(char*, int, int, int, unified_detector::UnifiedDetector::UNIFIED_DETECTOR_EXECUTE_PARAM::ImageFormat, unified_detector::UnifiedDetector::UNIFIED_DETECTOR_MODE::Mode, unified_detector::UnifiedDetector::UNIFIED_DETECTOR_EXECUTE_PARAM::ZoomType, char*)+1544) (BuildId: 1d35fbae6d1e54cdc468f7d8766db9993f3595be)
+02-01 15:59:42.611 31619 31619 F DEBUG   :       #12 pc 0000000000084b80  /data/app/~~7vjEdAiqnNeeBOAP3JAh9A==/vizinsight.atl.sceneoptimizerpro-nyl0wVftnJc3GdvZXGU_Wg==/lib/arm64/libUnifiedDetector.camera.samsung.so (unified_detector::UnifiedDetector::execute_with_tracking(unified_detector::UnifiedDetector::UNIFIED_DETECTOR_MODE, unified_detector::UnifiedDetector::UNIFIED_DETECTOR_EXECUTE_PARAM, char*)+44) (BuildId: 1d35fbae6d1e54cdc468f7d8766db9993f3595be)
+02-01 15:59:42.611 31619 31619 F DEBUG   :       #13 pc 000000000001474c  /data/app/~~7vjEdAiqnNeeBOAP3JAh9A==/vizinsight.atl.sceneoptimizerpro-nyl0wVftnJc3GdvZXGU_Wg==/lib/arm64/libSceneSegmenterJNI.so (Java_vizinsight_atl_image_1segmenter_VZImageSegmenter_executeWithTrackJNI+176) (BuildId: 72b09ffb27e237fc447db0e131440094e9fba044)
+02-01 15:59:42.611 31619 31619 F DEBUG   :       #14 pc 00000000002e5100  /apex/com.android.art/lib64/libart.so (art_quick_generic_jni_trampoline+144) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:42.611 31619 31619 F DEBUG   :       #15 pc 00000000002cdd94  /apex/com.android.art/lib64/libart.so (art_quick_invoke_stub+612) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:42.611 31619 31619 F DEBUG   :       #16 pc 000000000026e624  /apex/com.android.art/lib64/libart.so (art::ArtMethod::Invoke(art::Thread*, unsigned int*, unsigned int, art::JValue*, char const*)+220) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:42.611 31619 31619 F DEBUG   :       #17 pc 0000000000508928  /apex/com.android.art/lib64/libart.so (bool art::interpreter::DoCall<true>(art::ArtMethod*, art::Thread*, art::ShadowFrame&, art::Instruction const*, unsigned short, bool, art::JValue*)+2008) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:42.611 31619 31619 F DEBUG   :       #18 pc 000000000048d078  /apex/com.android.art/lib64/libart.so (void art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+8480) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:42.611 31619 31619 F DEBUG   :       #19 pc 00000000003c49d8  /apex/com.android.art/lib64/libart.so (ExecuteSwitchImplAsm+8) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:42.611 31619 31619 F DEBUG   :       #20 pc 0000000000001e98  <anonymous:7d626b7000> (vizinsight.atl.image_segmenter.VZImageSegmenter.execute+0)
+02-01 15:59:42.611 31619 31619 F DEBUG   :       #21 pc 00000000003c55a4  /apex/com.android.art/lib64/libart.so (art::interpreter::ArtInterpreterToInterpreterBridge(art::Thread*, art::CodeItemDataAccessor const&, art::ShadowFrame*, art::JValue*)+448) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:42.611 31619 31619 F DEBUG   :       #22 pc 0000000000508750  /apex/com.android.art/lib64/libart.so (bool art::interpreter::DoCall<true>(art::ArtMethod*, art::Thread*, art::ShadowFrame&, art::Instruction const*, unsigned short, bool, art::JValue*)+1536) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:42.611 31619 31619 F DEBUG   :       #23 pc 000000000048d078  /apex/com.android.art/lib64/libart.so (void art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+8480) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:42.611 31619 31619 F DEBUG   :       #24 pc 00000000003c49d8  /apex/com.android.art/lib64/libart.so (ExecuteSwitchImplAsm+8) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:42.611 31619 31619 F DEBUG   :       #25 pc 00000000000020b8  <anonymous:7d626b7000> (vizinsight.atl.image_segmenter.VZImageSegmenter.execute+0)
+02-01 15:59:42.611 31619 31619 F DEBUG   :       #26 pc 00000000003c4630  /apex/com.android.art/lib64/libart.so (art::interpreter::Execute(art::Thread*, art::CodeItemDataAccessor const&, art::ShadowFrame&, art::JValue, bool, bool) (.__uniq.112435418011751916792819755956732575238.llvm.15926011731833139376)+364) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:42.611 31619 31619 F DEBUG   :       #27 pc 00000000003c3d64  /apex/com.android.art/lib64/libart.so (artQuickToInterpreterBridge+1020) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:42.611 31619 31619 F DEBUG   :       #28 pc 00000000002e5238  /apex/com.android.art/lib64/libart.so (art_quick_to_interpreter_bridge+88) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:42.611 31619 31619 F DEBUG   :       #29 pc 00000000005a266c  [anon_shmem:dalvik-jit-code-cache] (offset 0x2000000) (vizinsight.atl.sceneoptimizerpro.BatchTestActivity$TestRunner.doInBackground+1900)
+02-01 15:59:42.611 31619 31619 F DEBUG   :       #30 pc 00000000002ce0f0  /apex/com.android.art/lib64/libart.so (art_quick_osr_stub+64) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:42.611 31619 31619 F DEBUG   :       #31 pc 0000000000359244  /apex/com.android.art/lib64/libart.so (art::jit::Jit::MaybeDoOnStackReplacement(art::Thread*, art::ArtMethod*, unsigned int, int, art::JValue*)+1228) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:42.611 31619 31619 F DEBUG   :       #32 pc 000000000048d380  /apex/com.android.art/lib64/libart.so (void art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+9256) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:42.611 31619 31619 F DEBUG   :       #33 pc 00000000003c49d8  /apex/com.android.art/lib64/libart.so (ExecuteSwitchImplAsm+8) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:42.611 31619 31619 F DEBUG   :       #34 pc 00000000000141c8  <anonymous:7d433ef000> (vizinsight.atl.sceneoptimizerpro.BatchTestActivity$TestRunner.doInBackground+0)
+02-01 15:59:42.611 31619 31619 F DEBUG   :       #35 pc 00000000003c55a4  /apex/com.android.art/lib64/libart.so (art::interpreter::ArtInterpreterToInterpreterBridge(art::Thread*, art::CodeItemDataAccessor const&, art::ShadowFrame*, art::JValue*)+448) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:42.611 31619 31619 F DEBUG   :       #36 pc 000000000057f8a4  /apex/com.android.art/lib64/libart.so (bool art::interpreter::DoCall<false>(art::ArtMethod*, art::Thread*, art::ShadowFrame&, art::Instruction const*, unsigned short, bool, art::JValue*)+3696) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:42.611 31619 31619 F DEBUG   :       #37 pc 000000000048b524  /apex/com.android.art/lib64/libart.so (void art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+1484) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:42.611 31619 31619 F DEBUG   :       #38 pc 00000000003c49d8  /apex/com.android.art/lib64/libart.so (ExecuteSwitchImplAsm+8) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:42.611 31619 31619 F DEBUG   :       #39 pc 0000000000014f9c  <anonymous:7d433ef000> (vizinsight.atl.sceneoptimizerpro.BatchTestActivity$TestRunner.doInBackground+0)
+02-01 15:59:42.611 31619 31619 F DEBUG   :       #40 pc 00000000003c55a4  /apex/com.android.art/lib64/libart.so (art::interpreter::ArtInterpreterToInterpreterBridge(art::Thread*, art::CodeItemDataAccessor const&, art::ShadowFrame*, art::JValue*)+448) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:42.611 31619 31619 F DEBUG   :       #41 pc 000000000057f8a4  /apex/com.android.art/lib64/libart.so (bool art::interpreter::DoCall<false>(art::ArtMethod*, art::Thread*, art::ShadowFrame&, art::Instruction const*, unsigned short, bool, art::JValue*)+3696) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:42.611 31619 31619 F DEBUG   :       #42 pc 000000000048b524  /apex/com.android.art/lib64/libart.so (void art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+1484) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:42.611 31619 31619 F DEBUG   :       #43 pc 00000000003c49d8  /apex/com.android.art/lib64/libart.so (ExecuteSwitchImplAsm+8) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:42.611 31619 31619 F DEBUG   :       #44 pc 0000000000335b58  /system/framework/framework.jar (offset 0x1030000) (android.os.AsyncTask$3.call+0)
+02-01 15:59:42.611 31619 31619 F DEBUG   :       #45 pc 00000000003c55a4  /apex/com.android.art/lib64/libart.so (art::interpreter::ArtInterpreterToInterpreterBridge(art::Thread*, art::CodeItemDataAccessor const&, art::ShadowFrame*, art::JValue*)+448) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:42.611 31619 31619 F DEBUG   :       #46 pc 000000000057f8a4  /apex/com.android.art/lib64/libart.so (bool art::interpreter::DoCall<false>(art::ArtMethod*, art::Thread*, art::ShadowFrame&, art::Instruction const*, unsigned short, bool, art::JValue*)+3696) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:42.611 31619 31619 F DEBUG   :       #47 pc 000000000048b6ec  /apex/com.android.art/lib64/libart.so (void art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+1940) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:42.611 31619 31619 F DEBUG   :       #48 pc 00000000003c49d8  /apex/com.android.art/lib64/libart.so (ExecuteSwitchImplAsm+8) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:42.611 31619 31619 F DEBUG   :       #49 pc 0000000000252d1c  /apex/com.android.art/javalib/core-oj.jar (java.util.concurrent.FutureTask.run+0)
+02-01 15:59:42.611 31619 31619 F DEBUG   :       #50 pc 00000000003c55a4  /apex/com.android.art/lib64/libart.so (art::interpreter::ArtInterpreterToInterpreterBridge(art::Thread*, art::CodeItemDataAccessor const&, art::ShadowFrame*, art::JValue*)+448) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:42.611 31619 31619 F DEBUG   :       #51 pc 000000000057f8a4  /apex/com.android.art/lib64/libart.so (bool art::interpreter::DoCall<false>(art::ArtMethod*, art::Thread*, art::ShadowFrame&, art::Instruction const*, unsigned short, bool, art::JValue*)+3696) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:42.611 31619 31619 F DEBUG   :       #52 pc 000000000048b6ec  /apex/com.android.art/lib64/libart.so (void art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+1940) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:42.611 31619 31619 F DEBUG   :       #53 pc 00000000003c49d8  /apex/com.android.art/lib64/libart.so (ExecuteSwitchImplAsm+8) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:42.611 31619 31619 F DEBUG   :       #54 pc 0000000000335d3c  /system/framework/framework.jar (offset 0x1030000) (android.os.AsyncTask$SerialExecutor$1.run+0)
+02-01 15:59:42.611 31619 31619 F DEBUG   :       #55 pc 00000000003c4630  /apex/com.android.art/lib64/libart.so (art::interpreter::Execute(art::Thread*, art::CodeItemDataAccessor const&, art::ShadowFrame&, art::JValue, bool, bool) (.__uniq.112435418011751916792819755956732575238.llvm.15926011731833139376)+364) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:42.611 31619 31619 F DEBUG   :       #56 pc 00000000003c3d64  /apex/com.android.art/lib64/libart.so (artQuickToInterpreterBridge+1020) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:42.611 31619 31619 F DEBUG   :       #57 pc 00000000002e5238  /apex/com.android.art/lib64/libart.so (art_quick_to_interpreter_bridge+88) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:42.611 31619 31619 F DEBUG   :       #58 pc 00000000002b67cc  [anon_shmem:dalvik-jit-code-cache] (offset 0x2000000) (java.util.concurrent.ThreadPoolExecutor.runWorker+444)
+02-01 15:59:42.611 31619 31619 F DEBUG   :       #59 pc 00000000002b5fc0  [anon_shmem:dalvik-jit-code-cache] (offset 0x2000000) (java.util.concurrent.ThreadPoolExecutor$Worker.run+128)
+02-01 15:59:42.611 31619 31619 F DEBUG   :       #60 pc 0000000000004af8  [anon_shmem:dalvik-jit-code-cache] (offset 0x2000000) (java.lang.Thread.run+136)
+02-01 15:59:42.611 31619 31619 F DEBUG   :       #61 pc 00000000002cdd94  /apex/com.android.art/lib64/libart.so (art_quick_invoke_stub+612) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:42.611 31619 31619 F DEBUG   :       #62 pc 000000000026e624  /apex/com.android.art/lib64/libart.so (art::ArtMethod::Invoke(art::Thread*, unsigned int*, unsigned int, art::JValue*, char const*)+220) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:42.611 31619 31619 F DEBUG   :       #63 pc 00000000004c3e2c  /apex/com.android.art/lib64/libart.so (art::Thread::CreateCallback(void*)+1184) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:42.612 31619 31619 F DEBUG   :       #64 pc 00000000004c397c  /apex/com.android.art/lib64/libart.so (art::Thread::CreateCallbackWithUffdGc(void*)+8) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 15:59:42.612 31619 31619 F DEBUG   :       #65 pc 00000000000866ec  /apex/com.android.runtime/lib64/bionic/libc.so (__pthread_start(void*) (.__uniq.67847048707805468364044055584648682506)+184) (BuildId: e28deee9fc7ad1daecee81acb7c02e5b)
+02-01 15:59:42.612 31619 31619 F DEBUG   :       #66 pc 000000000007900c  /apex/com.android.runtime/lib64/bionic/libc.so (__start_thread+68) (BuildId: e28deee9fc7ad1daecee81acb7c02e5b)
+02-01 17:21:30.345  2782  2903 F libc    : Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 2903 (AsyncTask #1), pid 2782 (binder:2782_5)
+02-01 17:21:30.647  2941  2941 F DEBUG   : *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+02-01 17:21:30.648  2941  2941 F DEBUG   : Build fingerprint: 'samsung/m2qsqw/m2q:16/BP4A.250916.030/S947USQU0AYK3_OYN0AYK3:userdebug/test-keys'
+02-01 17:21:30.648  2941  2941 F DEBUG   : Kernel Release: '6.12.30-android16-5-ud-abogkiS947USQU0AYK3-4k'
+02-01 17:21:30.648  2941  2941 F DEBUG   : Revision: '8'
+02-01 17:21:30.648  2941  2941 F DEBUG   : ABI: 'arm64'
+02-01 17:21:30.648  2941  2941 F DEBUG   : Processor: '-1'
+02-01 17:21:30.648  2941  2941 F DEBUG   : Timestamp: 2026-02-01 17:21:30.378746223+0530
+02-01 17:21:30.648  2941  2941 F DEBUG   : Process uptime: 10s
+02-01 17:21:30.648  2941  2941 F DEBUG   : Executable: /system/bin/app_process64
+02-01 17:21:30.648  2941  2941 F DEBUG   : Cmdline: vizinsight.atl.sceneoptimizerpro
+02-01 17:21:30.648  2941  2941 F DEBUG   : pid: 2782, tid: 2903, name: AsyncTask #1  >>> vizinsight.atl.sceneoptimizerpro <<<
+02-01 17:21:30.648  2941  2941 F DEBUG   : uid: 10397
+02-01 17:21:30.648  2941  2941 F DEBUG   : tagged_addr_ctrl: 0000000000000001 (PR_TAGGED_ADDR_ENABLE)
+02-01 17:21:30.648  2941  2941 F DEBUG   : pac_enabled_keys: 000000000000000f (PR_PAC_APIAKEY, PR_PAC_APIBKEY, PR_PAC_APDAKEY, PR_PAC_APDBKEY)
+02-01 17:21:30.648  2941  2941 F DEBUG   : esr: 0000000092000006 (Data Abort Exception 0x24)
+02-01 17:21:30.648  2941  2941 F DEBUG   : signal 6 (SIGABRT), code -1 (SI_QUEUE), fault addr --------
+02-01 17:21:30.648  2941  2941 F DEBUG   : Abort message: 'terminating with uncaught exception of type std::bad_alloc: std::bad_alloc'
+02-01 17:21:30.648  2941  2941 F DEBUG   :     x0  0000000000000000  x1  0000000000000b57  x2  0000000000000006  x3  00000079cf570720
+02-01 17:21:30.648  2941  2941 F DEBUG   :     x4  736f646277641f73  x5  736f646277641f73  x6  736f646277641f73  x7  7f7f7f7f7f7f7f7f
+02-01 17:21:30.648  2941  2941 F DEBUG   :     x8  00000000000000f0  x9  67f0c3accf8f13aa  x10 000000ff00000020  x11 000000003b9ac9ff
+02-01 17:21:30.648  2941  2941 F DEBUG   :     x12 000000007fffffff  x13 000000000ac8db34  x14 00004d1b46419e42  x15 0000000034155555
+02-01 17:21:30.648  2941  2941 F DEBUG   :     x16 0000007d2f5b4138  x17 0000007d2f5996c0  x18 00000079c949c000  x19 0000000000000ade
+02-01 17:21:30.648  2941  2941 F DEBUG   :     x20 0000000000000b57  x21 00000000ffffffff  x22 00000000ffffff80  x23 00000000ffffffc8
+02-01 17:21:30.648  2941  2941 F DEBUG   :     x24 00000079cf570850  x25 0000007d2f5b5290  x26 00000079cf5708b8  x27 0000007a83c941f0
+02-01 17:21:30.648  2941  2941 F DEBUG   :     x28 0000007a83c94288  x29 00000079cf5707a0
+02-01 17:21:30.648  2941  2941 F DEBUG   :     lr  0000007d2f53a784  sp  00000079cf570720  pc  0000007d2f53a7a8  pst 0000000000001000
+02-01 17:21:30.648  2941  2941 F DEBUG   :     esr 0000000092000006
+02-01 17:21:30.648  2941  2941 F DEBUG   : 67 total frames
+02-01 17:21:30.648  2941  2941 F DEBUG   : backtrace:
+02-01 17:21:30.648  2941  2941 F DEBUG   :       #00 pc 00000000000757a8  /apex/com.android.runtime/lib64/bionic/libc.so (abort+160) (BuildId: e28deee9fc7ad1daecee81acb7c02e5b)
+02-01 17:21:30.648  2941  2941 F DEBUG   :       #01 pc 00000000000476a4  /data/app/~~7vjEdAiqnNeeBOAP3JAh9A==/vizinsight.atl.sceneoptimizerpro-nyl0wVftnJc3GdvZXGU_Wg==/lib/arm64/libc++.so (abort_message+244) (BuildId: 0d31a2cd7b6a5b44c355320c2cd1c162)
+02-01 17:21:30.648  2941  2941 F DEBUG   :       #02 pc 00000000000478ac  /data/app/~~7vjEdAiqnNeeBOAP3JAh9A==/vizinsight.atl.sceneoptimizerpro-nyl0wVftnJc3GdvZXGU_Wg==/lib/arm64/libc++.so (demangling_terminate_handler()+268) (BuildId: 0d31a2cd7b6a5b44c355320c2cd1c162)
+02-01 17:21:30.648  2941  2941 F DEBUG   :       #03 pc 0000000000059d04  /data/app/~~7vjEdAiqnNeeBOAP3JAh9A==/vizinsight.atl.sceneoptimizerpro-nyl0wVftnJc3GdvZXGU_Wg==/lib/arm64/libc++.so (std::__terminate(void (*)())+12) (BuildId: 0d31a2cd7b6a5b44c355320c2cd1c162)
+02-01 17:21:30.648  2941  2941 F DEBUG   :       #04 pc 00000000000593fc  /data/app/~~7vjEdAiqnNeeBOAP3JAh9A==/vizinsight.atl.sceneoptimizerpro-nyl0wVftnJc3GdvZXGU_Wg==/lib/arm64/libc++.so (__cxxabiv1::failed_throw(__cxxabiv1::__cxa_exception*)+28) (BuildId: 0d31a2cd7b6a5b44c355320c2cd1c162)
+02-01 17:21:30.648  2941  2941 F DEBUG   :       #05 pc 0000000000059378  /data/app/~~7vjEdAiqnNeeBOAP3JAh9A==/vizinsight.atl.sceneoptimizerpro-nyl0wVftnJc3GdvZXGU_Wg==/lib/arm64/libc++.so (__cxa_throw+120) (BuildId: 0d31a2cd7b6a5b44c355320c2cd1c162)
+02-01 17:21:30.648  2941  2941 F DEBUG   :       #06 pc 00000000000d7218  /data/app/~~7vjEdAiqnNeeBOAP3JAh9A==/vizinsight.atl.sceneoptimizerpro-nyl0wVftnJc3GdvZXGU_Wg==/lib/arm64/libUnifiedDetector.camera.samsung.so (Eigen::DenseStorage<float, -1, -1, 1, 0>::resize(long, long, long)+172) (BuildId: 1d35fbae6d1e54cdc468f7d8766db9993f3595be)
+02-01 17:21:30.648  2941  2941 F DEBUG   :       #07 pc 00000000000e1a1c  /data/app/~~7vjEdAiqnNeeBOAP3JAh9A==/vizinsight.atl.sceneoptimizerpro-nyl0wVftnJc3GdvZXGU_Wg==/lib/arm64/libUnifiedDetector.camera.samsung.so (ocsort::KalmanFilterNew::unfreeze()+5388) (BuildId: 1d35fbae6d1e54cdc468f7d8766db9993f3595be)
+02-01 17:21:30.648  2941  2941 F DEBUG   :       #08 pc 00000000000ded60  /data/app/~~7vjEdAiqnNeeBOAP3JAh9A==/vizinsight.atl.sceneoptimizerpro-nyl0wVftnJc3GdvZXGU_Wg==/lib/arm64/libUnifiedDetector.camera.samsung.so (ocsort::KalmanFilterNew::update(Eigen::Matrix<float, -1, 1, 0, -1, 1>*)+100) (BuildId: 1d35fbae6d1e54cdc468f7d8766db9993f3595be)
+02-01 17:21:30.648  2941  2941 F DEBUG   :       #09 pc 00000000000dbde0  /data/app/~~7vjEdAiqnNeeBOAP3JAh9A==/vizinsight.atl.sceneoptimizerpro-nyl0wVftnJc3GdvZXGU_Wg==/lib/arm64/libUnifiedDetector.camera.samsung.so (ocsort::KalmanBoxTracker::update(Eigen::Matrix<float, 5, 1, 0, 5, 1>*, int)+2108) (BuildId: 1d35fbae6d1e54cdc468f7d8766db9993f3595be)
+02-01 17:21:30.648  2941  2941 F DEBUG   :       #10 pc 00000000000f7590  /data/app/~~7vjEdAiqnNeeBOAP3JAh9A==/vizinsight.atl.sceneoptimizerpro-nyl0wVftnJc3GdvZXGU_Wg==/lib/arm64/libUnifiedDetector.camera.samsung.so (ocsort::OCSort::update(Eigen::Matrix<float, -1, -1, 0, -1, -1>)+2248) (BuildId: 1d35fbae6d1e54cdc468f7d8766db9993f3595be)
+02-01 17:21:30.648  2941  2941 F DEBUG   :       #11 pc 0000000000091b8c  /data/app/~~7vjEdAiqnNeeBOAP3JAh9A==/vizinsight.atl.sceneoptimizerpro-nyl0wVftnJc3GdvZXGU_Wg==/lib/arm64/libUnifiedDetector.camera.samsung.so (UnifiedDetectorImpl::execute_with_tracking(char*, int, int, int, unified_detector::UnifiedDetector::UNIFIED_DETECTOR_EXECUTE_PARAM::ImageFormat, unified_detector::UnifiedDetector::UNIFIED_DETECTOR_MODE::Mode, unified_detector::UnifiedDetector::UNIFIED_DETECTOR_EXECUTE_PARAM::ZoomType, char*)+1544) (BuildId: 1d35fbae6d1e54cdc468f7d8766db9993f3595be)
+02-01 17:21:30.648  2941  2941 F DEBUG   :       #12 pc 0000000000084b80  /data/app/~~7vjEdAiqnNeeBOAP3JAh9A==/vizinsight.atl.sceneoptimizerpro-nyl0wVftnJc3GdvZXGU_Wg==/lib/arm64/libUnifiedDetector.camera.samsung.so (unified_detector::UnifiedDetector::execute_with_tracking(unified_detector::UnifiedDetector::UNIFIED_DETECTOR_MODE, unified_detector::UnifiedDetector::UNIFIED_DETECTOR_EXECUTE_PARAM, char*)+44) (BuildId: 1d35fbae6d1e54cdc468f7d8766db9993f3595be)
+02-01 17:21:30.648  2941  2941 F DEBUG   :       #13 pc 000000000001474c  /data/app/~~7vjEdAiqnNeeBOAP3JAh9A==/vizinsight.atl.sceneoptimizerpro-nyl0wVftnJc3GdvZXGU_Wg==/lib/arm64/libSceneSegmenterJNI.so (Java_vizinsight_atl_image_1segmenter_VZImageSegmenter_executeWithTrackJNI+176) (BuildId: 72b09ffb27e237fc447db0e131440094e9fba044)
+02-01 17:21:30.648  2941  2941 F DEBUG   :       #14 pc 00000000002e5100  /apex/com.android.art/lib64/libart.so (art_quick_generic_jni_trampoline+144) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:21:30.648  2941  2941 F DEBUG   :       #15 pc 00000000002cdd94  /apex/com.android.art/lib64/libart.so (art_quick_invoke_stub+612) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:21:30.648  2941  2941 F DEBUG   :       #16 pc 000000000026e624  /apex/com.android.art/lib64/libart.so (art::ArtMethod::Invoke(art::Thread*, unsigned int*, unsigned int, art::JValue*, char const*)+220) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:21:30.648  2941  2941 F DEBUG   :       #17 pc 0000000000508928  /apex/com.android.art/lib64/libart.so (bool art::interpreter::DoCall<true>(art::ArtMethod*, art::Thread*, art::ShadowFrame&, art::Instruction const*, unsigned short, bool, art::JValue*)+2008) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:21:30.648  2941  2941 F DEBUG   :       #18 pc 000000000048d078  /apex/com.android.art/lib64/libart.so (void art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+8480) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:21:30.648  2941  2941 F DEBUG   :       #19 pc 00000000003c49d8  /apex/com.android.art/lib64/libart.so (ExecuteSwitchImplAsm+8) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:21:30.648  2941  2941 F DEBUG   :       #20 pc 0000000000001e98  <anonymous:7d626b7000> (vizinsight.atl.image_segmenter.VZImageSegmenter.execute+0)
+02-01 17:21:30.648  2941  2941 F DEBUG   :       #21 pc 00000000003c55a4  /apex/com.android.art/lib64/libart.so (art::interpreter::ArtInterpreterToInterpreterBridge(art::Thread*, art::CodeItemDataAccessor const&, art::ShadowFrame*, art::JValue*)+448) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:21:30.648  2941  2941 F DEBUG   :       #22 pc 0000000000508750  /apex/com.android.art/lib64/libart.so (bool art::interpreter::DoCall<true>(art::ArtMethod*, art::Thread*, art::ShadowFrame&, art::Instruction const*, unsigned short, bool, art::JValue*)+1536) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:21:30.648  2941  2941 F DEBUG   :       #23 pc 000000000048d078  /apex/com.android.art/lib64/libart.so (void art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+8480) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:21:30.648  2941  2941 F DEBUG   :       #24 pc 00000000003c49d8  /apex/com.android.art/lib64/libart.so (ExecuteSwitchImplAsm+8) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:21:30.648  2941  2941 F DEBUG   :       #25 pc 00000000000020b8  <anonymous:7d626b7000> (vizinsight.atl.image_segmenter.VZImageSegmenter.execute+0)
+02-01 17:21:30.648  2941  2941 F DEBUG   :       #26 pc 00000000003c4630  /apex/com.android.art/lib64/libart.so (art::interpreter::Execute(art::Thread*, art::CodeItemDataAccessor const&, art::ShadowFrame&, art::JValue, bool, bool) (.__uniq.112435418011751916792819755956732575238.llvm.15926011731833139376)+364) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:21:30.648  2941  2941 F DEBUG   :       #27 pc 00000000003c3d64  /apex/com.android.art/lib64/libart.so (artQuickToInterpreterBridge+1020) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:21:30.648  2941  2941 F DEBUG   :       #28 pc 00000000002e5238  /apex/com.android.art/lib64/libart.so (art_quick_to_interpreter_bridge+88) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:21:30.648  2941  2941 F DEBUG   :       #29 pc 000000000058c8fc  [anon_shmem:dalvik-jit-code-cache] (offset 0x2000000) (vizinsight.atl.sceneoptimizerpro.BatchTestActivity$TestRunner.doInBackground+1900)
+02-01 17:21:30.648  2941  2941 F DEBUG   :       #30 pc 00000000002ce0f0  /apex/com.android.art/lib64/libart.so (art_quick_osr_stub+64) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:21:30.648  2941  2941 F DEBUG   :       #31 pc 0000000000359244  /apex/com.android.art/lib64/libart.so (art::jit::Jit::MaybeDoOnStackReplacement(art::Thread*, art::ArtMethod*, unsigned int, int, art::JValue*)+1228) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:21:30.648  2941  2941 F DEBUG   :       #32 pc 000000000048d380  /apex/com.android.art/lib64/libart.so (void art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+9256) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:21:30.648  2941  2941 F DEBUG   :       #33 pc 00000000003c49d8  /apex/com.android.art/lib64/libart.so (ExecuteSwitchImplAsm+8) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:21:30.648  2941  2941 F DEBUG   :       #34 pc 00000000000141c8  <anonymous:7d435c9000> (vizinsight.atl.sceneoptimizerpro.BatchTestActivity$TestRunner.doInBackground+0)
+02-01 17:21:30.648  2941  2941 F DEBUG   :       #35 pc 00000000003c55a4  /apex/com.android.art/lib64/libart.so (art::interpreter::ArtInterpreterToInterpreterBridge(art::Thread*, art::CodeItemDataAccessor const&, art::ShadowFrame*, art::JValue*)+448) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:21:30.648  2941  2941 F DEBUG   :       #36 pc 000000000057f8a4  /apex/com.android.art/lib64/libart.so (bool art::interpreter::DoCall<false>(art::ArtMethod*, art::Thread*, art::ShadowFrame&, art::Instruction const*, unsigned short, bool, art::JValue*)+3696) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:21:30.648  2941  2941 F DEBUG   :       #37 pc 000000000048b524  /apex/com.android.art/lib64/libart.so (void art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+1484) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:21:30.648  2941  2941 F DEBUG   :       #38 pc 00000000003c49d8  /apex/com.android.art/lib64/libart.so (ExecuteSwitchImplAsm+8) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:21:30.649  2941  2941 F DEBUG   :       #39 pc 0000000000014f9c  <anonymous:7d435c9000> (vizinsight.atl.sceneoptimizerpro.BatchTestActivity$TestRunner.doInBackground+0)
+02-01 17:21:30.649  2941  2941 F DEBUG   :       #40 pc 00000000003c55a4  /apex/com.android.art/lib64/libart.so (art::interpreter::ArtInterpreterToInterpreterBridge(art::Thread*, art::CodeItemDataAccessor const&, art::ShadowFrame*, art::JValue*)+448) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:21:30.649  2941  2941 F DEBUG   :       #41 pc 000000000057f8a4  /apex/com.android.art/lib64/libart.so (bool art::interpreter::DoCall<false>(art::ArtMethod*, art::Thread*, art::ShadowFrame&, art::Instruction const*, unsigned short, bool, art::JValue*)+3696) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:21:30.649  2941  2941 F DEBUG   :       #42 pc 000000000048b524  /apex/com.android.art/lib64/libart.so (void art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+1484) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:21:30.649  2941  2941 F DEBUG   :       #43 pc 00000000003c49d8  /apex/com.android.art/lib64/libart.so (ExecuteSwitchImplAsm+8) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:21:30.649  2941  2941 F DEBUG   :       #44 pc 0000000000335b58  /system/framework/framework.jar (offset 0x1030000) (android.os.AsyncTask$3.call+0)
+02-01 17:21:30.649  2941  2941 F DEBUG   :       #45 pc 00000000003c55a4  /apex/com.android.art/lib64/libart.so (art::interpreter::ArtInterpreterToInterpreterBridge(art::Thread*, art::CodeItemDataAccessor const&, art::ShadowFrame*, art::JValue*)+448) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:21:30.649  2941  2941 F DEBUG   :       #46 pc 000000000057f8a4  /apex/com.android.art/lib64/libart.so (bool art::interpreter::DoCall<false>(art::ArtMethod*, art::Thread*, art::ShadowFrame&, art::Instruction const*, unsigned short, bool, art::JValue*)+3696) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:21:30.649  2941  2941 F DEBUG   :       #47 pc 000000000048b6ec  /apex/com.android.art/lib64/libart.so (void art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+1940) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:21:30.649  2941  2941 F DEBUG   :       #48 pc 00000000003c49d8  /apex/com.android.art/lib64/libart.so (ExecuteSwitchImplAsm+8) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:21:30.649  2941  2941 F DEBUG   :       #49 pc 0000000000252d1c  /apex/com.android.art/javalib/core-oj.jar (java.util.concurrent.FutureTask.run+0)
+02-01 17:21:30.649  2941  2941 F DEBUG   :       #50 pc 00000000003c55a4  /apex/com.android.art/lib64/libart.so (art::interpreter::ArtInterpreterToInterpreterBridge(art::Thread*, art::CodeItemDataAccessor const&, art::ShadowFrame*, art::JValue*)+448) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:21:30.649  2941  2941 F DEBUG   :       #51 pc 000000000057f8a4  /apex/com.android.art/lib64/libart.so (bool art::interpreter::DoCall<false>(art::ArtMethod*, art::Thread*, art::ShadowFrame&, art::Instruction const*, unsigned short, bool, art::JValue*)+3696) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:21:30.649  2941  2941 F DEBUG   :       #52 pc 000000000048b6ec  /apex/com.android.art/lib64/libart.so (void art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+1940) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:21:30.649  2941  2941 F DEBUG   :       #53 pc 00000000003c49d8  /apex/com.android.art/lib64/libart.so (ExecuteSwitchImplAsm+8) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:21:30.649  2941  2941 F DEBUG   :       #54 pc 0000000000335d3c  /system/framework/framework.jar (offset 0x1030000) (android.os.AsyncTask$SerialExecutor$1.run+0)
+02-01 17:21:30.649  2941  2941 F DEBUG   :       #55 pc 00000000003c4630  /apex/com.android.art/lib64/libart.so (art::interpreter::Execute(art::Thread*, art::CodeItemDataAccessor const&, art::ShadowFrame&, art::JValue, bool, bool) (.__uniq.112435418011751916792819755956732575238.llvm.15926011731833139376)+364) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:21:30.649  2941  2941 F DEBUG   :       #56 pc 00000000003c3d64  /apex/com.android.art/lib64/libart.so (artQuickToInterpreterBridge+1020) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:21:30.649  2941  2941 F DEBUG   :       #57 pc 00000000002e5238  /apex/com.android.art/lib64/libart.so (art_quick_to_interpreter_bridge+88) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:21:30.649  2941  2941 F DEBUG   :       #58 pc 00000000002acafc  [anon_shmem:dalvik-jit-code-cache] (offset 0x2000000) (java.util.concurrent.ThreadPoolExecutor.runWorker+444)
+02-01 17:21:30.649  2941  2941 F DEBUG   :       #59 pc 00000000002ac670  [anon_shmem:dalvik-jit-code-cache] (offset 0x2000000) (java.util.concurrent.ThreadPoolExecutor$Worker.run+128)
+02-01 17:21:30.649  2941  2941 F DEBUG   :       #60 pc 000000000001a098  [anon_shmem:dalvik-jit-code-cache] (offset 0x2000000) (java.lang.Thread.run+136)
+02-01 17:21:30.649  2941  2941 F DEBUG   :       #61 pc 00000000002cdd94  /apex/com.android.art/lib64/libart.so (art_quick_invoke_stub+612) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:21:30.649  2941  2941 F DEBUG   :       #62 pc 000000000026e624  /apex/com.android.art/lib64/libart.so (art::ArtMethod::Invoke(art::Thread*, unsigned int*, unsigned int, art::JValue*, char const*)+220) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:21:30.649  2941  2941 F DEBUG   :       #63 pc 00000000004c3e2c  /apex/com.android.art/lib64/libart.so (art::Thread::CreateCallback(void*)+1184) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:21:30.649  2941  2941 F DEBUG   :       #64 pc 00000000004c397c  /apex/com.android.art/lib64/libart.so (art::Thread::CreateCallbackWithUffdGc(void*)+8) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:21:30.649  2941  2941 F DEBUG   :       #65 pc 00000000000866ec  /apex/com.android.runtime/lib64/bionic/libc.so (__pthread_start(void*) (.__uniq.67847048707805468364044055584648682506)+184) (BuildId: e28deee9fc7ad1daecee81acb7c02e5b)
+02-01 17:21:30.649  2941  2941 F DEBUG   :       #66 pc 000000000007900c  /apex/com.android.runtime/lib64/bionic/libc.so (__start_thread+68) (BuildId: e28deee9fc7ad1daecee81acb7c02e5b)
+02-01 17:22:05.672  2993  3936 F libc    : Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 3936 (AsyncTask #1), pid 2993 (binder:2993_6)
+02-01 17:22:05.968  3981  3981 F DEBUG   : *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+02-01 17:22:05.968  3981  3981 F DEBUG   : Build fingerprint: 'samsung/m2qsqw/m2q:16/BP4A.250916.030/S947USQU0AYK3_OYN0AYK3:userdebug/test-keys'
+02-01 17:22:05.968  3981  3981 F DEBUG   : Kernel Release: '6.12.30-android16-5-ud-abogkiS947USQU0AYK3-4k'
+02-01 17:22:05.968  3981  3981 F DEBUG   : Revision: '8'
+02-01 17:22:05.968  3981  3981 F DEBUG   : ABI: 'arm64'
+02-01 17:22:05.968  3981  3981 F DEBUG   : Processor: '-1'
+02-01 17:22:05.968  3981  3981 F DEBUG   : Timestamp: 2026-02-01 17:22:05.705893241+0530
+02-01 17:22:05.968  3981  3981 F DEBUG   : Process uptime: 36s
+02-01 17:22:05.968  3981  3981 F DEBUG   : Executable: /system/bin/app_process64
+02-01 17:22:05.968  3981  3981 F DEBUG   : Cmdline: vizinsight.atl.sceneoptimizerpro
+02-01 17:22:05.968  3981  3981 F DEBUG   : pid: 2993, tid: 3936, name: AsyncTask #1  >>> vizinsight.atl.sceneoptimizerpro <<<
+02-01 17:22:05.968  3981  3981 F DEBUG   : uid: 10397
+02-01 17:22:05.968  3981  3981 F DEBUG   : tagged_addr_ctrl: 0000000000000001 (PR_TAGGED_ADDR_ENABLE)
+02-01 17:22:05.968  3981  3981 F DEBUG   : pac_enabled_keys: 000000000000000f (PR_PAC_APIAKEY, PR_PAC_APIBKEY, PR_PAC_APDAKEY, PR_PAC_APDBKEY)
+02-01 17:22:05.968  3981  3981 F DEBUG   : esr: 0000000092000006 (Data Abort Exception 0x24)
+02-01 17:22:05.968  3981  3981 F DEBUG   : signal 6 (SIGABRT), code -1 (SI_QUEUE), fault addr --------
+02-01 17:22:05.968  3981  3981 F DEBUG   : Abort message: 'terminating with uncaught exception of type std::bad_alloc: std::bad_alloc'
+02-01 17:22:05.968  3981  3981 F DEBUG   :     x0  0000000000000000  x1  0000000000000f60  x2  0000000000000006  x3  00000079c7267720
+02-01 17:22:05.968  3981  3981 F DEBUG   :     x4  736f646277641f73  x5  736f646277641f73  x6  736f646277641f73  x7  7f7f7f7f7f7f7f7f
+02-01 17:22:05.968  3981  3981 F DEBUG   :     x8  00000000000000f0  x9  f4c93faf2af9670e  x10 000000ff00000020  x11 000000003b9ac9ff
+02-01 17:22:05.968  3981  3981 F DEBUG   :     x12 000000007fffffff  x13 000000000ac91a9c  x14 00004d1b6eaf9a16  x15 0000000034155555
+02-01 17:22:05.968  3981  3981 F DEBUG   :     x16 0000007d2f5b4138  x17 0000007d2f5996c0  x18 00000079c49d8000  x19 0000000000000bb1
+02-01 17:22:05.968  3981  3981 F DEBUG   :     x20 0000000000000f60  x21 00000000ffffffff  x22 00000000ffffff80  x23 00000000ffffffc8
+02-01 17:22:05.968  3981  3981 F DEBUG   :     x24 00000079c7267850  x25 0000007d2f5b5290  x26 00000079c72678b8  x27 0000007a83ca49e0
+02-01 17:22:05.968  3981  3981 F DEBUG   :     x28 0000007a83ca4a78  x29 00000079c72677a0
+02-01 17:22:05.968  3981  3981 F DEBUG   :     lr  0000007d2f53a784  sp  00000079c7267720  pc  0000007d2f53a7a8  pst 0000000000001000
+02-01 17:22:05.968  3981  3981 F DEBUG   :     esr 0000000092000006
+02-01 17:22:05.968  3981  3981 F DEBUG   : 67 total frames
+02-01 17:22:05.968  3981  3981 F DEBUG   : backtrace:
+02-01 17:22:05.968  3981  3981 F DEBUG   :       #00 pc 00000000000757a8  /apex/com.android.runtime/lib64/bionic/libc.so (abort+160) (BuildId: e28deee9fc7ad1daecee81acb7c02e5b)
+02-01 17:22:05.968  3981  3981 F DEBUG   :       #01 pc 00000000000476a4  /data/app/~~7vjEdAiqnNeeBOAP3JAh9A==/vizinsight.atl.sceneoptimizerpro-nyl0wVftnJc3GdvZXGU_Wg==/lib/arm64/libc++.so (abort_message+244) (BuildId: 0d31a2cd7b6a5b44c355320c2cd1c162)
+02-01 17:22:05.968  3981  3981 F DEBUG   :       #02 pc 00000000000478ac  /data/app/~~7vjEdAiqnNeeBOAP3JAh9A==/vizinsight.atl.sceneoptimizerpro-nyl0wVftnJc3GdvZXGU_Wg==/lib/arm64/libc++.so (demangling_terminate_handler()+268) (BuildId: 0d31a2cd7b6a5b44c355320c2cd1c162)
+02-01 17:22:05.968  3981  3981 F DEBUG   :       #03 pc 0000000000059d04  /data/app/~~7vjEdAiqnNeeBOAP3JAh9A==/vizinsight.atl.sceneoptimizerpro-nyl0wVftnJc3GdvZXGU_Wg==/lib/arm64/libc++.so (std::__terminate(void (*)())+12) (BuildId: 0d31a2cd7b6a5b44c355320c2cd1c162)
+02-01 17:22:05.968  3981  3981 F DEBUG   :       #04 pc 00000000000593fc  /data/app/~~7vjEdAiqnNeeBOAP3JAh9A==/vizinsight.atl.sceneoptimizerpro-nyl0wVftnJc3GdvZXGU_Wg==/lib/arm64/libc++.so (__cxxabiv1::failed_throw(__cxxabiv1::__cxa_exception*)+28) (BuildId: 0d31a2cd7b6a5b44c355320c2cd1c162)
+02-01 17:22:05.968  3981  3981 F DEBUG   :       #05 pc 0000000000059378  /data/app/~~7vjEdAiqnNeeBOAP3JAh9A==/vizinsight.atl.sceneoptimizerpro-nyl0wVftnJc3GdvZXGU_Wg==/lib/arm64/libc++.so (__cxa_throw+120) (BuildId: 0d31a2cd7b6a5b44c355320c2cd1c162)
+02-01 17:22:05.968  3981  3981 F DEBUG   :       #06 pc 00000000000d7218  /data/app/~~7vjEdAiqnNeeBOAP3JAh9A==/vizinsight.atl.sceneoptimizerpro-nyl0wVftnJc3GdvZXGU_Wg==/lib/arm64/libUnifiedDetector.camera.samsung.so (Eigen::DenseStorage<float, -1, -1, 1, 0>::resize(long, long, long)+172) (BuildId: 1d35fbae6d1e54cdc468f7d8766db9993f3595be)
+02-01 17:22:05.968  3981  3981 F DEBUG   :       #07 pc 00000000000e1a1c  /data/app/~~7vjEdAiqnNeeBOAP3JAh9A==/vizinsight.atl.sceneoptimizerpro-nyl0wVftnJc3GdvZXGU_Wg==/lib/arm64/libUnifiedDetector.camera.samsung.so (ocsort::KalmanFilterNew::unfreeze()+5388) (BuildId: 1d35fbae6d1e54cdc468f7d8766db9993f3595be)
+02-01 17:22:05.968  3981  3981 F DEBUG   :       #08 pc 00000000000ded60  /data/app/~~7vjEdAiqnNeeBOAP3JAh9A==/vizinsight.atl.sceneoptimizerpro-nyl0wVftnJc3GdvZXGU_Wg==/lib/arm64/libUnifiedDetector.camera.samsung.so (ocsort::KalmanFilterNew::update(Eigen::Matrix<float, -1, 1, 0, -1, 1>*)+100) (BuildId: 1d35fbae6d1e54cdc468f7d8766db9993f3595be)
+02-01 17:22:05.968  3981  3981 F DEBUG   :       #09 pc 00000000000dbde0  /data/app/~~7vjEdAiqnNeeBOAP3JAh9A==/vizinsight.atl.sceneoptimizerpro-nyl0wVftnJc3GdvZXGU_Wg==/lib/arm64/libUnifiedDetector.camera.samsung.so (ocsort::KalmanBoxTracker::update(Eigen::Matrix<float, 5, 1, 0, 5, 1>*, int)+2108) (BuildId: 1d35fbae6d1e54cdc468f7d8766db9993f3595be)
+02-01 17:22:05.968  3981  3981 F DEBUG   :       #10 pc 00000000000f7590  /data/app/~~7vjEdAiqnNeeBOAP3JAh9A==/vizinsight.atl.sceneoptimizerpro-nyl0wVftnJc3GdvZXGU_Wg==/lib/arm64/libUnifiedDetector.camera.samsung.so (ocsort::OCSort::update(Eigen::Matrix<float, -1, -1, 0, -1, -1>)+2248) (BuildId: 1d35fbae6d1e54cdc468f7d8766db9993f3595be)
+02-01 17:22:05.968  3981  3981 F DEBUG   :       #11 pc 0000000000091b8c  /data/app/~~7vjEdAiqnNeeBOAP3JAh9A==/vizinsight.atl.sceneoptimizerpro-nyl0wVftnJc3GdvZXGU_Wg==/lib/arm64/libUnifiedDetector.camera.samsung.so (UnifiedDetectorImpl::execute_with_tracking(char*, int, int, int, unified_detector::UnifiedDetector::UNIFIED_DETECTOR_EXECUTE_PARAM::ImageFormat, unified_detector::UnifiedDetector::UNIFIED_DETECTOR_MODE::Mode, unified_detector::UnifiedDetector::UNIFIED_DETECTOR_EXECUTE_PARAM::ZoomType, char*)+1544) (BuildId: 1d35fbae6d1e54cdc468f7d8766db9993f3595be)
+02-01 17:22:05.968  3981  3981 F DEBUG   :       #12 pc 0000000000084b80  /data/app/~~7vjEdAiqnNeeBOAP3JAh9A==/vizinsight.atl.sceneoptimizerpro-nyl0wVftnJc3GdvZXGU_Wg==/lib/arm64/libUnifiedDetector.camera.samsung.so (unified_detector::UnifiedDetector::execute_with_tracking(unified_detector::UnifiedDetector::UNIFIED_DETECTOR_MODE, unified_detector::UnifiedDetector::UNIFIED_DETECTOR_EXECUTE_PARAM, char*)+44) (BuildId: 1d35fbae6d1e54cdc468f7d8766db9993f3595be)
+02-01 17:22:05.968  3981  3981 F DEBUG   :       #13 pc 000000000001474c  /data/app/~~7vjEdAiqnNeeBOAP3JAh9A==/vizinsight.atl.sceneoptimizerpro-nyl0wVftnJc3GdvZXGU_Wg==/lib/arm64/libSceneSegmenterJNI.so (Java_vizinsight_atl_image_1segmenter_VZImageSegmenter_executeWithTrackJNI+176) (BuildId: 72b09ffb27e237fc447db0e131440094e9fba044)
+02-01 17:22:05.968  3981  3981 F DEBUG   :       #14 pc 00000000002e5100  /apex/com.android.art/lib64/libart.so (art_quick_generic_jni_trampoline+144) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:22:05.968  3981  3981 F DEBUG   :       #15 pc 00000000002cdd94  /apex/com.android.art/lib64/libart.so (art_quick_invoke_stub+612) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:22:05.968  3981  3981 F DEBUG   :       #16 pc 000000000026e624  /apex/com.android.art/lib64/libart.so (art::ArtMethod::Invoke(art::Thread*, unsigned int*, unsigned int, art::JValue*, char const*)+220) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:22:05.968  3981  3981 F DEBUG   :       #17 pc 0000000000508928  /apex/com.android.art/lib64/libart.so (bool art::interpreter::DoCall<true>(art::ArtMethod*, art::Thread*, art::ShadowFrame&, art::Instruction const*, unsigned short, bool, art::JValue*)+2008) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:22:05.968  3981  3981 F DEBUG   :       #18 pc 000000000048d078  /apex/com.android.art/lib64/libart.so (void art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+8480) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:22:05.968  3981  3981 F DEBUG   :       #19 pc 00000000003c49d8  /apex/com.android.art/lib64/libart.so (ExecuteSwitchImplAsm+8) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:22:05.968  3981  3981 F DEBUG   :       #20 pc 0000000000001e98  <anonymous:7d626b7000> (vizinsight.atl.image_segmenter.VZImageSegmenter.execute+0)
+02-01 17:22:05.968  3981  3981 F DEBUG   :       #21 pc 00000000003c55a4  /apex/com.android.art/lib64/libart.so (art::interpreter::ArtInterpreterToInterpreterBridge(art::Thread*, art::CodeItemDataAccessor const&, art::ShadowFrame*, art::JValue*)+448) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:22:05.968  3981  3981 F DEBUG   :       #22 pc 0000000000508750  /apex/com.android.art/lib64/libart.so (bool art::interpreter::DoCall<true>(art::ArtMethod*, art::Thread*, art::ShadowFrame&, art::Instruction const*, unsigned short, bool, art::JValue*)+1536) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:22:05.968  3981  3981 F DEBUG   :       #23 pc 000000000048d078  /apex/com.android.art/lib64/libart.so (void art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+8480) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:22:05.968  3981  3981 F DEBUG   :       #24 pc 00000000003c49d8  /apex/com.android.art/lib64/libart.so (ExecuteSwitchImplAsm+8) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:22:05.968  3981  3981 F DEBUG   :       #25 pc 00000000000020b8  <anonymous:7d626b7000> (vizinsight.atl.image_segmenter.VZImageSegmenter.execute+0)
+02-01 17:22:05.968  3981  3981 F DEBUG   :       #26 pc 00000000003c4630  /apex/com.android.art/lib64/libart.so (art::interpreter::Execute(art::Thread*, art::CodeItemDataAccessor const&, art::ShadowFrame&, art::JValue, bool, bool) (.__uniq.112435418011751916792819755956732575238.llvm.15926011731833139376)+364) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:22:05.968  3981  3981 F DEBUG   :       #27 pc 00000000003c3d64  /apex/com.android.art/lib64/libart.so (artQuickToInterpreterBridge+1020) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:22:05.968  3981  3981 F DEBUG   :       #28 pc 00000000002e5238  /apex/com.android.art/lib64/libart.so (art_quick_to_interpreter_bridge+88) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:22:05.968  3981  3981 F DEBUG   :       #29 pc 00000000005c6b6c  [anon_shmem:dalvik-jit-code-cache] (offset 0x2000000) (vizinsight.atl.sceneoptimizerpro.BatchTestActivity$TestRunner.doInBackground+1900)
+02-01 17:22:05.968  3981  3981 F DEBUG   :       #30 pc 00000000002ce0f0  /apex/com.android.art/lib64/libart.so (art_quick_osr_stub+64) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:22:05.968  3981  3981 F DEBUG   :       #31 pc 0000000000359244  /apex/com.android.art/lib64/libart.so (art::jit::Jit::MaybeDoOnStackReplacement(art::Thread*, art::ArtMethod*, unsigned int, int, art::JValue*)+1228) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:22:05.968  3981  3981 F DEBUG   :       #32 pc 000000000048d380  /apex/com.android.art/lib64/libart.so (void art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+9256) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:22:05.968  3981  3981 F DEBUG   :       #33 pc 00000000003c49d8  /apex/com.android.art/lib64/libart.so (ExecuteSwitchImplAsm+8) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:22:05.968  3981  3981 F DEBUG   :       #34 pc 00000000000141c8  <anonymous:7d433ef000> (vizinsight.atl.sceneoptimizerpro.BatchTestActivity$TestRunner.doInBackground+0)
+02-01 17:22:05.968  3981  3981 F DEBUG   :       #35 pc 00000000003c55a4  /apex/com.android.art/lib64/libart.so (art::interpreter::ArtInterpreterToInterpreterBridge(art::Thread*, art::CodeItemDataAccessor const&, art::ShadowFrame*, art::JValue*)+448) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:22:05.968  3981  3981 F DEBUG   :       #36 pc 000000000057f8a4  /apex/com.android.art/lib64/libart.so (bool art::interpreter::DoCall<false>(art::ArtMethod*, art::Thread*, art::ShadowFrame&, art::Instruction const*, unsigned short, bool, art::JValue*)+3696) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:22:05.968  3981  3981 F DEBUG   :       #37 pc 000000000048b524  /apex/com.android.art/lib64/libart.so (void art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+1484) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:22:05.968  3981  3981 F DEBUG   :       #38 pc 00000000003c49d8  /apex/com.android.art/lib64/libart.so (ExecuteSwitchImplAsm+8) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:22:05.968  3981  3981 F DEBUG   :       #39 pc 0000000000014f9c  <anonymous:7d433ef000> (vizinsight.atl.sceneoptimizerpro.BatchTestActivity$TestRunner.doInBackground+0)
+02-01 17:22:05.969  3981  3981 F DEBUG   :       #40 pc 00000000003c55a4  /apex/com.android.art/lib64/libart.so (art::interpreter::ArtInterpreterToInterpreterBridge(art::Thread*, art::CodeItemDataAccessor const&, art::ShadowFrame*, art::JValue*)+448) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:22:05.969  3981  3981 F DEBUG   :       #41 pc 000000000057f8a4  /apex/com.android.art/lib64/libart.so (bool art::interpreter::DoCall<false>(art::ArtMethod*, art::Thread*, art::ShadowFrame&, art::Instruction const*, unsigned short, bool, art::JValue*)+3696) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:22:05.969  3981  3981 F DEBUG   :       #42 pc 000000000048b524  /apex/com.android.art/lib64/libart.so (void art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+1484) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:22:05.969  3981  3981 F DEBUG   :       #43 pc 00000000003c49d8  /apex/com.android.art/lib64/libart.so (ExecuteSwitchImplAsm+8) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:22:05.969  3981  3981 F DEBUG   :       #44 pc 0000000000335b58  /system/framework/framework.jar (offset 0x1030000) (android.os.AsyncTask$3.call+0)
+02-01 17:22:05.969  3981  3981 F DEBUG   :       #45 pc 00000000003c55a4  /apex/com.android.art/lib64/libart.so (art::interpreter::ArtInterpreterToInterpreterBridge(art::Thread*, art::CodeItemDataAccessor const&, art::ShadowFrame*, art::JValue*)+448) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:22:05.969  3981  3981 F DEBUG   :       #46 pc 000000000057f8a4  /apex/com.android.art/lib64/libart.so (bool art::interpreter::DoCall<false>(art::ArtMethod*, art::Thread*, art::ShadowFrame&, art::Instruction const*, unsigned short, bool, art::JValue*)+3696) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:22:05.969  3981  3981 F DEBUG   :       #47 pc 000000000048b6ec  /apex/com.android.art/lib64/libart.so (void art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+1940) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:22:05.969  3981  3981 F DEBUG   :       #48 pc 00000000003c49d8  /apex/com.android.art/lib64/libart.so (ExecuteSwitchImplAsm+8) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:22:05.969  3981  3981 F DEBUG   :       #49 pc 0000000000252d1c  /apex/com.android.art/javalib/core-oj.jar (java.util.concurrent.FutureTask.run+0)
+02-01 17:22:05.969  3981  3981 F DEBUG   :       #50 pc 00000000003c55a4  /apex/com.android.art/lib64/libart.so (art::interpreter::ArtInterpreterToInterpreterBridge(art::Thread*, art::CodeItemDataAccessor const&, art::ShadowFrame*, art::JValue*)+448) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:22:05.969  3981  3981 F DEBUG   :       #51 pc 000000000057f8a4  /apex/com.android.art/lib64/libart.so (bool art::interpreter::DoCall<false>(art::ArtMethod*, art::Thread*, art::ShadowFrame&, art::Instruction const*, unsigned short, bool, art::JValue*)+3696) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:22:05.969  3981  3981 F DEBUG   :       #52 pc 000000000048b6ec  /apex/com.android.art/lib64/libart.so (void art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+1940) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:22:05.969  3981  3981 F DEBUG   :       #53 pc 00000000003c49d8  /apex/com.android.art/lib64/libart.so (ExecuteSwitchImplAsm+8) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:22:05.969  3981  3981 F DEBUG   :       #54 pc 0000000000335d3c  /system/framework/framework.jar (offset 0x1030000) (android.os.AsyncTask$SerialExecutor$1.run+0)
+02-01 17:22:05.969  3981  3981 F DEBUG   :       #55 pc 00000000003c4630  /apex/com.android.art/lib64/libart.so (art::interpreter::Execute(art::Thread*, art::CodeItemDataAccessor const&, art::ShadowFrame&, art::JValue, bool, bool) (.__uniq.112435418011751916792819755956732575238.llvm.15926011731833139376)+364) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:22:05.969  3981  3981 F DEBUG   :       #56 pc 00000000003c3d64  /apex/com.android.art/lib64/libart.so (artQuickToInterpreterBridge+1020) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:22:05.969  3981  3981 F DEBUG   :       #57 pc 00000000002e5238  /apex/com.android.art/lib64/libart.so (art_quick_to_interpreter_bridge+88) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:22:05.969  3981  3981 F DEBUG   :       #58 pc 000000000029cb6c  [anon_shmem:dalvik-jit-code-cache] (offset 0x2000000) (java.util.concurrent.ThreadPoolExecutor.runWorker+444)
+02-01 17:22:05.969  3981  3981 F DEBUG   :       #59 pc 000000000029c900  [anon_shmem:dalvik-jit-code-cache] (offset 0x2000000) (java.util.concurrent.ThreadPoolExecutor$Worker.run+128)
+02-01 17:22:05.969  3981  3981 F DEBUG   :       #60 pc 0000000000004af8  [anon_shmem:dalvik-jit-code-cache] (offset 0x2000000) (java.lang.Thread.run+136)
+02-01 17:22:05.969  3981  3981 F DEBUG   :       #61 pc 00000000002cdd94  /apex/com.android.art/lib64/libart.so (art_quick_invoke_stub+612) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:22:05.969  3981  3981 F DEBUG   :       #62 pc 000000000026e624  /apex/com.android.art/lib64/libart.so (art::ArtMethod::Invoke(art::Thread*, unsigned int*, unsigned int, art::JValue*, char const*)+220) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:22:05.969  3981  3981 F DEBUG   :       #63 pc 00000000004c3e2c  /apex/com.android.art/lib64/libart.so (art::Thread::CreateCallback(void*)+1184) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:22:05.969  3981  3981 F DEBUG   :       #64 pc 00000000004c397c  /apex/com.android.art/lib64/libart.so (art::Thread::CreateCallbackWithUffdGc(void*)+8) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:22:05.969  3981  3981 F DEBUG   :       #65 pc 00000000000866ec  /apex/com.android.runtime/lib64/bionic/libc.so (__pthread_start(void*) (.__uniq.67847048707805468364044055584648682506)+184) (BuildId: e28deee9fc7ad1daecee81acb7c02e5b)
+02-01 17:22:05.969  3981  3981 F DEBUG   :       #66 pc 000000000007900c  /apex/com.android.runtime/lib64/bionic/libc.so (__start_thread+68) (BuildId: e28deee9fc7ad1daecee81acb7c02e5b)
+02-01 17:38:49.721 17270 17403 F libc    : Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 17403 (AsyncTask #1), pid 17270 (binder:17270_3)
+02-01 17:38:50.020 17465 17465 F DEBUG   : *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+02-01 17:38:50.020 17465 17465 F DEBUG   : Build fingerprint: 'samsung/m2qsqw/m2q:16/BP4A.250916.030/S947USQU0AYK3_OYN0AYK3:userdebug/test-keys'
+02-01 17:38:50.020 17465 17465 F DEBUG   : Kernel Release: '6.12.30-android16-5-ud-abogkiS947USQU0AYK3-4k'
+02-01 17:38:50.021 17465 17465 F DEBUG   : Revision: '8'
+02-01 17:38:50.021 17465 17465 F DEBUG   : ABI: 'arm64'
+02-01 17:38:50.021 17465 17465 F DEBUG   : Processor: '-1'
+02-01 17:38:50.021 17465 17465 F DEBUG   : Timestamp: 2026-02-01 17:38:49.763731920+0530
+02-01 17:38:50.021 17465 17465 F DEBUG   : Process uptime: 11s
+02-01 17:38:50.021 17465 17465 F DEBUG   : Executable: /system/bin/app_process64
+02-01 17:38:50.021 17465 17465 F DEBUG   : Cmdline: vizinsight.atl.sceneoptimizerpro
+02-01 17:38:50.021 17465 17465 F DEBUG   : pid: 17270, tid: 17403, name: AsyncTask #1  >>> vizinsight.atl.sceneoptimizerpro <<<
+02-01 17:38:50.021 17465 17465 F DEBUG   : uid: 10397
+02-01 17:38:50.021 17465 17465 F DEBUG   : tagged_addr_ctrl: 0000000000000001 (PR_TAGGED_ADDR_ENABLE)
+02-01 17:38:50.021 17465 17465 F DEBUG   : pac_enabled_keys: 000000000000000f (PR_PAC_APIAKEY, PR_PAC_APIBKEY, PR_PAC_APDAKEY, PR_PAC_APDBKEY)
+02-01 17:38:50.021 17465 17465 F DEBUG   : esr: 0000000092000006 (Data Abort Exception 0x24)
+02-01 17:38:50.021 17465 17465 F DEBUG   : signal 6 (SIGABRT), code -1 (SI_QUEUE), fault addr --------
+02-01 17:38:50.021 17465 17465 F DEBUG   : Abort message: 'terminating with uncaught exception of type std::bad_alloc: std::bad_alloc'
+02-01 17:38:50.021 17465 17465 F DEBUG   :     x0  0000000000000000  x1  00000000000043fb  x2  0000000000000006  x3  00000079c85f46f0
+02-01 17:38:50.021 17465 17465 F DEBUG   :     x4  736f646277641f73  x5  736f646277641f73  x6  736f646277641f73  x7  7f7f7f7f7f7f7f7f
+02-01 17:38:50.021 17465 17465 F DEBUG   :     x8  00000000000000f0  x9  f7dec1a9afaf4943  x10 000000ff00000020  x11 000000003b9ac9ff
+02-01 17:38:50.021 17465 17465 F DEBUG   :     x12 000000007fffffff  x13 000000000ace3ff2  x14 00004d1febba900a  x15 0000000034155555
+02-01 17:38:50.021 17465 17465 F DEBUG   :     x16 0000007d2f5b4138  x17 0000007d2f5996c0  x18 00000079c51a4000  x19 0000000000004376
+02-01 17:38:50.021 17465 17465 F DEBUG   :     x20 00000000000043fb  x21 00000000ffffffff  x22 00000000ffffff80  x23 00000000ffffffc8
+02-01 17:38:50.021 17465 17465 F DEBUG   :     x24 00000079c85f4820  x25 0000007d2f5b5290  x26 00000079c85f4888  x27 0000007a83caaa70
+02-01 17:38:50.021 17465 17465 F DEBUG   :     x28 0000007a83caab08  x29 00000079c85f4770
+02-01 17:38:50.021 17465 17465 F DEBUG   :     lr  0000007d2f53a784  sp  00000079c85f46f0  pc  0000007d2f53a7a8  pst 0000000000001000
+02-01 17:38:50.021 17465 17465 F DEBUG   :     esr 0000000092000006
+02-01 17:38:50.021 17465 17465 F DEBUG   : 67 total frames
+02-01 17:38:50.021 17465 17465 F DEBUG   : backtrace:
+02-01 17:38:50.021 17465 17465 F DEBUG   :       #00 pc 00000000000757a8  /apex/com.android.runtime/lib64/bionic/libc.so (abort+160) (BuildId: e28deee9fc7ad1daecee81acb7c02e5b)
+02-01 17:38:50.021 17465 17465 F DEBUG   :       #01 pc 00000000000476a4  /data/app/~~_Ld5803-OBKRN-c-Tss2TQ==/vizinsight.atl.sceneoptimizerpro-u417dXrm_X21a7gZH7qRFw==/lib/arm64/libc++.so (abort_message+244) (BuildId: 0d31a2cd7b6a5b44c355320c2cd1c162)
+02-01 17:38:50.021 17465 17465 F DEBUG   :       #02 pc 00000000000478ac  /data/app/~~_Ld5803-OBKRN-c-Tss2TQ==/vizinsight.atl.sceneoptimizerpro-u417dXrm_X21a7gZH7qRFw==/lib/arm64/libc++.so (demangling_terminate_handler()+268) (BuildId: 0d31a2cd7b6a5b44c355320c2cd1c162)
+02-01 17:38:50.021 17465 17465 F DEBUG   :       #03 pc 0000000000059d04  /data/app/~~_Ld5803-OBKRN-c-Tss2TQ==/vizinsight.atl.sceneoptimizerpro-u417dXrm_X21a7gZH7qRFw==/lib/arm64/libc++.so (std::__terminate(void (*)())+12) (BuildId: 0d31a2cd7b6a5b44c355320c2cd1c162)
+02-01 17:38:50.021 17465 17465 F DEBUG   :       #04 pc 00000000000593fc  /data/app/~~_Ld5803-OBKRN-c-Tss2TQ==/vizinsight.atl.sceneoptimizerpro-u417dXrm_X21a7gZH7qRFw==/lib/arm64/libc++.so (__cxxabiv1::failed_throw(__cxxabiv1::__cxa_exception*)+28) (BuildId: 0d31a2cd7b6a5b44c355320c2cd1c162)
+02-01 17:38:50.021 17465 17465 F DEBUG   :       #05 pc 0000000000059378  /data/app/~~_Ld5803-OBKRN-c-Tss2TQ==/vizinsight.atl.sceneoptimizerpro-u417dXrm_X21a7gZH7qRFw==/lib/arm64/libc++.so (__cxa_throw+120) (BuildId: 0d31a2cd7b6a5b44c355320c2cd1c162)
+02-01 17:38:50.021 17465 17465 F DEBUG   :       #06 pc 00000000000d7c8c  /data/app/~~_Ld5803-OBKRN-c-Tss2TQ==/vizinsight.atl.sceneoptimizerpro-u417dXrm_X21a7gZH7qRFw==/lib/arm64/libUnifiedDetector.camera.samsung.so (Eigen::DenseStorage<float, -1, -1, 1, 0>::resize(long, long, long)+172) (BuildId: 93c097e4b628019ea6b51c914e286544567c5a27)
+02-01 17:38:50.021 17465 17465 F DEBUG   :       #07 pc 00000000000e269c  /data/app/~~_Ld5803-OBKRN-c-Tss2TQ==/vizinsight.atl.sceneoptimizerpro-u417dXrm_X21a7gZH7qRFw==/lib/arm64/libUnifiedDetector.camera.samsung.so (ocsort::KalmanFilterNew::unfreeze()+5388) (BuildId: 93c097e4b628019ea6b51c914e286544567c5a27)
+02-01 17:38:50.021 17465 17465 F DEBUG   :       #08 pc 00000000000df9e0  /data/app/~~_Ld5803-OBKRN-c-Tss2TQ==/vizinsight.atl.sceneoptimizerpro-u417dXrm_X21a7gZH7qRFw==/lib/arm64/libUnifiedDetector.camera.samsung.so (ocsort::KalmanFilterNew::update(Eigen::Matrix<float, -1, 1, 0, -1, 1>*)+100) (BuildId: 93c097e4b628019ea6b51c914e286544567c5a27)
+02-01 17:38:50.021 17465 17465 F DEBUG   :       #09 pc 00000000000dc92c  /data/app/~~_Ld5803-OBKRN-c-Tss2TQ==/vizinsight.atl.sceneoptimizerpro-u417dXrm_X21a7gZH7qRFw==/lib/arm64/libUnifiedDetector.camera.samsung.so (ocsort::KalmanBoxTracker::update(Eigen::Matrix<float, 5, 1, 0, 5, 1>*, int)+2324) (BuildId: 93c097e4b628019ea6b51c914e286544567c5a27)
+02-01 17:38:50.021 17465 17465 F DEBUG   :       #10 pc 00000000000f8210  /data/app/~~_Ld5803-OBKRN-c-Tss2TQ==/vizinsight.atl.sceneoptimizerpro-u417dXrm_X21a7gZH7qRFw==/lib/arm64/libUnifiedDetector.camera.samsung.so (ocsort::OCSort::update(Eigen::Matrix<float, -1, -1, 0, -1, -1>)+2248) (BuildId: 93c097e4b628019ea6b51c914e286544567c5a27)
+02-01 17:38:50.021 17465 17465 F DEBUG   :       #11 pc 00000000000924a0  /data/app/~~_Ld5803-OBKRN-c-Tss2TQ==/vizinsight.atl.sceneoptimizerpro-u417dXrm_X21a7gZH7qRFw==/lib/arm64/libUnifiedDetector.camera.samsung.so (UnifiedDetectorImpl::execute_with_tracking(char*, int, int, int, unified_detector::UnifiedDetector::UNIFIED_DETECTOR_EXECUTE_PARAM::ImageFormat, unified_detector::UnifiedDetector::UNIFIED_DETECTOR_MODE::Mode, unified_detector::UnifiedDetector::UNIFIED_DETECTOR_EXECUTE_PARAM::ZoomType, char*)+1940) (BuildId: 93c097e4b628019ea6b51c914e286544567c5a27)
+02-01 17:38:50.021 17465 17465 F DEBUG   :       #12 pc 0000000000084fc0  /data/app/~~_Ld5803-OBKRN-c-Tss2TQ==/vizinsight.atl.sceneoptimizerpro-u417dXrm_X21a7gZH7qRFw==/lib/arm64/libUnifiedDetector.camera.samsung.so (unified_detector::UnifiedDetector::execute_with_tracking(unified_detector::UnifiedDetector::UNIFIED_DETECTOR_MODE, unified_detector::UnifiedDetector::UNIFIED_DETECTOR_EXECUTE_PARAM, char*)+44) (BuildId: 93c097e4b628019ea6b51c914e286544567c5a27)
+02-01 17:38:50.021 17465 17465 F DEBUG   :       #13 pc 000000000001474c  /data/app/~~_Ld5803-OBKRN-c-Tss2TQ==/vizinsight.atl.sceneoptimizerpro-u417dXrm_X21a7gZH7qRFw==/lib/arm64/libSceneSegmenterJNI.so (Java_vizinsight_atl_image_1segmenter_VZImageSegmenter_executeWithTrackJNI+176) (BuildId: b98cb1ff20b802026846e326e67d70bd4edaa465)
+02-01 17:38:50.021 17465 17465 F DEBUG   :       #14 pc 00000000002e5100  /apex/com.android.art/lib64/libart.so (art_quick_generic_jni_trampoline+144) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:38:50.021 17465 17465 F DEBUG   :       #15 pc 00000000002cdd94  /apex/com.android.art/lib64/libart.so (art_quick_invoke_stub+612) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:38:50.021 17465 17465 F DEBUG   :       #16 pc 000000000026e624  /apex/com.android.art/lib64/libart.so (art::ArtMethod::Invoke(art::Thread*, unsigned int*, unsigned int, art::JValue*, char const*)+220) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:38:50.022 17465 17465 F DEBUG   :       #17 pc 0000000000508928  /apex/com.android.art/lib64/libart.so (bool art::interpreter::DoCall<true>(art::ArtMethod*, art::Thread*, art::ShadowFrame&, art::Instruction const*, unsigned short, bool, art::JValue*)+2008) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:38:50.022 17465 17465 F DEBUG   :       #18 pc 000000000048d078  /apex/com.android.art/lib64/libart.so (void art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+8480) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:38:50.022 17465 17465 F DEBUG   :       #19 pc 00000000003c49d8  /apex/com.android.art/lib64/libart.so (ExecuteSwitchImplAsm+8) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:38:50.022 17465 17465 F DEBUG   :       #20 pc 0000000000001e9c  <anonymous:7d626b7000> (vizinsight.atl.image_segmenter.VZImageSegmenter.execute+0)
+02-01 17:38:50.022 17465 17465 F DEBUG   :       #21 pc 00000000003c55a4  /apex/com.android.art/lib64/libart.so (art::interpreter::ArtInterpreterToInterpreterBridge(art::Thread*, art::CodeItemDataAccessor const&, art::ShadowFrame*, art::JValue*)+448) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:38:50.022 17465 17465 F DEBUG   :       #22 pc 0000000000508750  /apex/com.android.art/lib64/libart.so (bool art::interpreter::DoCall<true>(art::ArtMethod*, art::Thread*, art::ShadowFrame&, art::Instruction const*, unsigned short, bool, art::JValue*)+1536) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:38:50.022 17465 17465 F DEBUG   :       #23 pc 000000000048d078  /apex/com.android.art/lib64/libart.so (void art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+8480) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:38:50.022 17465 17465 F DEBUG   :       #24 pc 00000000003c49d8  /apex/com.android.art/lib64/libart.so (ExecuteSwitchImplAsm+8) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:38:50.022 17465 17465 F DEBUG   :       #25 pc 00000000000020c8  <anonymous:7d626b7000> (vizinsight.atl.image_segmenter.VZImageSegmenter.execute+0)
+02-01 17:38:50.022 17465 17465 F DEBUG   :       #26 pc 00000000003c4630  /apex/com.android.art/lib64/libart.so (art::interpreter::Execute(art::Thread*, art::CodeItemDataAccessor const&, art::ShadowFrame&, art::JValue, bool, bool) (.__uniq.112435418011751916792819755956732575238.llvm.15926011731833139376)+364) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:38:50.022 17465 17465 F DEBUG   :       #27 pc 00000000003c3d64  /apex/com.android.art/lib64/libart.so (artQuickToInterpreterBridge+1020) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:38:50.022 17465 17465 F DEBUG   :       #28 pc 00000000002e5238  /apex/com.android.art/lib64/libart.so (art_quick_to_interpreter_bridge+88) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:38:50.022 17465 17465 F DEBUG   :       #29 pc 000000000058c3cc  [anon_shmem:dalvik-jit-code-cache] (offset 0x2000000) (vizinsight.atl.sceneoptimizerpro.BatchTestActivity$TestRunner.doInBackground+1900)
+02-01 17:38:50.022 17465 17465 F DEBUG   :       #30 pc 00000000002ce0f0  /apex/com.android.art/lib64/libart.so (art_quick_osr_stub+64) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:38:50.022 17465 17465 F DEBUG   :       #31 pc 0000000000359244  /apex/com.android.art/lib64/libart.so (art::jit::Jit::MaybeDoOnStackReplacement(art::Thread*, art::ArtMethod*, unsigned int, int, art::JValue*)+1228) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:38:50.022 17465 17465 F DEBUG   :       #32 pc 000000000048d380  /apex/com.android.art/lib64/libart.so (void art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+9256) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:38:50.022 17465 17465 F DEBUG   :       #33 pc 00000000003c49d8  /apex/com.android.art/lib64/libart.so (ExecuteSwitchImplAsm+8) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:38:50.022 17465 17465 F DEBUG   :       #34 pc 00000000000141c8  <anonymous:7d42f2f000> (vizinsight.atl.sceneoptimizerpro.BatchTestActivity$TestRunner.doInBackground+0)
+02-01 17:38:50.022 17465 17465 F DEBUG   :       #35 pc 00000000003c55a4  /apex/com.android.art/lib64/libart.so (art::interpreter::ArtInterpreterToInterpreterBridge(art::Thread*, art::CodeItemDataAccessor const&, art::ShadowFrame*, art::JValue*)+448) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:38:50.022 17465 17465 F DEBUG   :       #36 pc 000000000057f8a4  /apex/com.android.art/lib64/libart.so (bool art::interpreter::DoCall<false>(art::ArtMethod*, art::Thread*, art::ShadowFrame&, art::Instruction const*, unsigned short, bool, art::JValue*)+3696) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:38:50.022 17465 17465 F DEBUG   :       #37 pc 000000000048b524  /apex/com.android.art/lib64/libart.so (void art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+1484) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:38:50.022 17465 17465 F DEBUG   :       #38 pc 00000000003c49d8  /apex/com.android.art/lib64/libart.so (ExecuteSwitchImplAsm+8) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:38:50.022 17465 17465 F DEBUG   :       #39 pc 0000000000014f9c  <anonymous:7d42f2f000> (vizinsight.atl.sceneoptimizerpro.BatchTestActivity$TestRunner.doInBackground+0)
+02-01 17:38:50.022 17465 17465 F DEBUG   :       #40 pc 00000000003c55a4  /apex/com.android.art/lib64/libart.so (art::interpreter::ArtInterpreterToInterpreterBridge(art::Thread*, art::CodeItemDataAccessor const&, art::ShadowFrame*, art::JValue*)+448) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:38:50.022 17465 17465 F DEBUG   :       #41 pc 000000000057f8a4  /apex/com.android.art/lib64/libart.so (bool art::interpreter::DoCall<false>(art::ArtMethod*, art::Thread*, art::ShadowFrame&, art::Instruction const*, unsigned short, bool, art::JValue*)+3696) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:38:50.022 17465 17465 F DEBUG   :       #42 pc 000000000048b524  /apex/com.android.art/lib64/libart.so (void art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+1484) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:38:50.022 17465 17465 F DEBUG   :       #43 pc 00000000003c49d8  /apex/com.android.art/lib64/libart.so (ExecuteSwitchImplAsm+8) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:38:50.022 17465 17465 F DEBUG   :       #44 pc 0000000000335b58  /system/framework/framework.jar (offset 0x1030000) (android.os.AsyncTask$3.call+0)
+02-01 17:38:50.022 17465 17465 F DEBUG   :       #45 pc 00000000003c55a4  /apex/com.android.art/lib64/libart.so (art::interpreter::ArtInterpreterToInterpreterBridge(art::Thread*, art::CodeItemDataAccessor const&, art::ShadowFrame*, art::JValue*)+448) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:38:50.022 17465 17465 F DEBUG   :       #46 pc 000000000057f8a4  /apex/com.android.art/lib64/libart.so (bool art::interpreter::DoCall<false>(art::ArtMethod*, art::Thread*, art::ShadowFrame&, art::Instruction const*, unsigned short, bool, art::JValue*)+3696) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:38:50.022 17465 17465 F DEBUG   :       #47 pc 000000000048b6ec  /apex/com.android.art/lib64/libart.so (void art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+1940) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:38:50.022 17465 17465 F DEBUG   :       #48 pc 00000000003c49d8  /apex/com.android.art/lib64/libart.so (ExecuteSwitchImplAsm+8) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:38:50.022 17465 17465 F DEBUG   :       #49 pc 0000000000252d1c  /apex/com.android.art/javalib/core-oj.jar (java.util.concurrent.FutureTask.run+0)
+02-01 17:38:50.022 17465 17465 F DEBUG   :       #50 pc 00000000003c55a4  /apex/com.android.art/lib64/libart.so (art::interpreter::ArtInterpreterToInterpreterBridge(art::Thread*, art::CodeItemDataAccessor const&, art::ShadowFrame*, art::JValue*)+448) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:38:50.022 17465 17465 F DEBUG   :       #51 pc 000000000057f8a4  /apex/com.android.art/lib64/libart.so (bool art::interpreter::DoCall<false>(art::ArtMethod*, art::Thread*, art::ShadowFrame&, art::Instruction const*, unsigned short, bool, art::JValue*)+3696) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:38:50.022 17465 17465 F DEBUG   :       #52 pc 000000000048b6ec  /apex/com.android.art/lib64/libart.so (void art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+1940) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:38:50.022 17465 17465 F DEBUG   :       #53 pc 00000000003c49d8  /apex/com.android.art/lib64/libart.so (ExecuteSwitchImplAsm+8) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:38:50.022 17465 17465 F DEBUG   :       #54 pc 0000000000335d3c  /system/framework/framework.jar (offset 0x1030000) (android.os.AsyncTask$SerialExecutor$1.run+0)
+02-01 17:38:50.022 17465 17465 F DEBUG   :       #55 pc 00000000003c4630  /apex/com.android.art/lib64/libart.so (art::interpreter::Execute(art::Thread*, art::CodeItemDataAccessor const&, art::ShadowFrame&, art::JValue, bool, bool) (.__uniq.112435418011751916792819755956732575238.llvm.15926011731833139376)+364) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:38:50.022 17465 17465 F DEBUG   :       #56 pc 00000000003c3d64  /apex/com.android.art/lib64/libart.so (artQuickToInterpreterBridge+1020) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:38:50.022 17465 17465 F DEBUG   :       #57 pc 00000000002e5238  /apex/com.android.art/lib64/libart.so (art_quick_to_interpreter_bridge+88) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:38:50.022 17465 17465 F DEBUG   :       #58 pc 00000000002b1c3c  [anon_shmem:dalvik-jit-code-cache] (offset 0x2000000) (java.util.concurrent.ThreadPoolExecutor.runWorker+444)
+02-01 17:38:50.022 17465 17465 F DEBUG   :       #59 pc 00000000002b19d0  [anon_shmem:dalvik-jit-code-cache] (offset 0x2000000) (java.util.concurrent.ThreadPoolExecutor$Worker.run+128)
+02-01 17:38:50.023 17465 17465 F DEBUG   :       #60 pc 0000000000004af8  [anon_shmem:dalvik-jit-code-cache] (offset 0x2000000) (java.lang.Thread.run+136)
+02-01 17:38:50.023 17465 17465 F DEBUG   :       #61 pc 00000000002cdd94  /apex/com.android.art/lib64/libart.so (art_quick_invoke_stub+612) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:38:50.023 17465 17465 F DEBUG   :       #62 pc 000000000026e624  /apex/com.android.art/lib64/libart.so (art::ArtMethod::Invoke(art::Thread*, unsigned int*, unsigned int, art::JValue*, char const*)+220) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:38:50.023 17465 17465 F DEBUG   :       #63 pc 00000000004c3e2c  /apex/com.android.art/lib64/libart.so (art::Thread::CreateCallback(void*)+1184) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:38:50.023 17465 17465 F DEBUG   :       #64 pc 00000000004c397c  /apex/com.android.art/lib64/libart.so (art::Thread::CreateCallbackWithUffdGc(void*)+8) (BuildId: 6cac8d43981d3cdaec56bfd359a7c85c)
+02-01 17:38:50.023 17465 17465 F DEBUG   :       #65 pc 00000000000866ec  /apex/com.android.runtime/lib64/bionic/libc.so (__pthread_start(void*) (.__uniq.67847048707805468364044055584648682506)+184) (BuildId: e28deee9fc7ad1daecee81acb7c02e5b)
+02-01 17:38:50.023 17465 17465 F DEBUG   :       #66 pc 000000000007900c  /apex/com.android.runtime/lib64/bionic/libc.so (__start_thread+68) (BuildId: e28deee9fc7ad1daecee81acb7c02e5b)
+02-01 17:39:16.228 17517 17912 F libc    : Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 17912 (AsyncTask #1), pid 17517 (binder:17517_4)
+02-01 17:39:16.547 17968 17968 F DEBUG   : *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+02-01 17:39:16.547 17968 17968 F DEBUG   : Build fingerprint: 'samsung/m2qsqw/m2q:16/BP4A.250916.030/S947USQU0AYK3_OYN0AYK3:userdebug/test-keys'
+02-01 17:39:16.548 17968 17968 F DEBUG   : Kernel Release: '6.12.30-android16-5-ud-abogkiS947USQU0AYK3-4k'
+02-01 17:39:16.548 17968 17968 F DEBUG   : Revision: '8'
+02-01 17:39:16.548 17968 17968 F DEBUG   : ABI: 'arm64'
+02-01 17:39:16.548 17968 17968 F DEBUG   : Processor: '-1'
+02-01 17:39:16.548 17968 17968 F DEBUG   : Timestamp: 2026-02-01 17:39:16.265722952+0530
+02-01 17:39:16.548 17968 17968 F DEBUG   : Process uptime: 27s
+02-01 17:39:16.548 17968 17968 F DEBUG   : Executable: /system/bin/app_process64
+02-01 17:39:16.548 17968 17968 F DEBUG   : Cmdline: vizinsight.atl.sceneoptimizerpro
+02-01 17:39:16.548 17968 17968 F DEBUG   : pid: 17517, tid: 17912, name: AsyncTask #1  >>> vizinsight.atl.sceneoptimizerpro <<<
+02-01 17:39:16.548 17968 17968 F DEBUG   : uid: 10397
+02-01 17:39:16.548 17968 17968 F DEBUG   : tagged_addr_ctrl: 0000000000000001 (PR_TAGGED_ADDR_ENABLE)
+02-01 17:39:16.548 17968 17968 F DEBUG   : pac_enabled_keys: 000000000000000f (PR_PAC_APIAKEY, PR_PAC_APIBKEY, PR_PAC_APDAKEY, PR_PAC_APDBKEY)
+02-01 17:39:16.548 17968 17968 F DEBUG   : esr: 0000000092000006 (Data Abort Exception 0x24)
+02-01 17:39:16.548 17968 17968 F DEBUG   : signal 6 (SIGABRT), code -1 (SI_QUEUE), fault addr --------
+02-01 17:39:16.548 17968 17968 F DEBUG   : Abort message: 'terminating with uncaught exception of type std::bad_alloc: std::bad_alloc'
+02-01 17:39:16.548 17968 17968 F DEBUG   :     x0  0000000000000000  x1  00000000000045f8  x2  0000000000000006  x3  00000079cb2676f0
+02-01 17:39:16.548 17968 17968 F DEBUG   :     x4  736f646277641f73  x5  736f646277641f73  x6  736f646277641f73  x7  7f7f7f7f7f7f7f7f
+02-01 17:39:16.548 17968 17968 F DEBUG   :     x8  00000000000000f0  x9  6a204774b5981903  x10 000000ff00000020  x11 000000003b9ac9ff
+02-01 17:39:16.548 17968 17968 F DEBUG   :     x12 000000007fffffff  x13 000000000ace70fa  x14 00004d200a1023fc  x15 0000000034155555
+02-01 17:39:16.548 17968 17968 F DEBUG   :     x16 0000007d2f5b4138  x17 0000007d2f5996c0  x18 00000079ca168000  x19 000000000000446d
+02-01 17:39:16.548 17968 17968 F DEBUG   :     x20 00000000000045f8  x21 00000000ffffffff  x22 00000000ffffff80  x23 00000000ffffffc8
+02-01 17:39:16.548 17968 17968 F DEBUG   :     x24 00000079cb267820  x25 0000007d2f5b5290  x26 00000079cb267888  x27 0000007a83ca49e0
+02-01 17:39:16.548 17968 17968 F DEBUG   :     x28 0000007a83ca4a78  x29 00000079cb267770
+02-01 17:39:16.548 17968 17968 F DEBUG   :     lr  0000007d2f53a784  sp  00000079cb2676f0  pc  0000007d2f53a7a8  pst 0000000000001000
+02-01 17:39:16.548 17968 17968 F DEBUG   :     esr 0000000092000006
+02-01 17:39:16.548 17968 17968 F DEBUG   : 67 total frames
+02-01 17:39:16.548 17968 17968 F DEBUG   : backtrace:
